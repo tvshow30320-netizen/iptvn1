@@ -1,0 +1,4099 @@
+#EXTM3U
+#EXTINF:125, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="Movies" - 24 Hour Free Movies (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d1b5mlajbmvkjv.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/UDU-DistroTV/145.m3u8?ads.vf=7FhdsxqVxOi
+#EXTINF:0,27 TwentySeven [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://live2.msf.cdn.mediaset.net/content/hls_h0_cls_vos/live/channel(ts)/index.m3u8
+#EXTINF:0,30A TV Classic Movies (720p)
+#EXTVLCOPT:network-caching=1000
+https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
+#EXTINF:0,50 Cent Action (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
+#EXTINF:0,70s Cinema
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
+#EXTINF:0,80s Rewind
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
+#EXTINF:0,90s Throwback
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
+#EXTINF:0,312 #EXTVLCOPT:network-caching=1000
+http://176.126.166.43:1935/live/312kino/playlist.m3u8
+#EXTINF:0,&flix HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/1322.m3u8
+#EXTINF:0,&pictures HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/185.m3u8
+#EXTINF:0,&TV (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.229.254.25:7001/play/a09v/index.m3u8
+#EXTINF:0,&TV International (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg01117-amg01117c1-amgplt0029.playout.now3.amagi.tv/playlist/amg01117-amg01117c1-amgplt0029/playlist.m3u8
+#EXTINF:0,&xplor HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a001/index.m3u8
+#EXTINF:0,@TV (720p)
+#EXTVLCOPT:network-caching=1000
+http://49.0.87.24:1936/HDAttv/Attv/playlist.m3u8
+#EXTINF:0,ABN Bible Movies (720p)
+#EXTVLCOPT:network-caching=1000
+https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
+#EXTINF:0,Abzy Dhakad (504p)
+#EXTVLCOPT:network-caching=1000
+http://57.129.53.130:21001/ABZY_Dhakad/master.m3u8
+#EXTINF:0,Abzy Movies (504p)
+#EXTVLCOPT:network-caching=1000
+http://57.129.53.130:21001/ABZY_Movies/master.m3u8
+#EXTINF:0,Action 24 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
+#EXTINF:0,Adrenalina Pura TV
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
+#EXTINF:0,Afghan Nobel Movies (720p)
+#EXTVLCOPT:network-caching=1000
+https://live.relentlessinnovations.net:1936/afghannobel/afghannobel/playlist.m3u8
+#EXTINF:0,Aflam (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
+#EXTINF:0,Afra Film
+#EXTVLCOPT:network-caching=1000
+https://afrafhls.wns.live/hls/stream.m3u8
+#EXTINF:0,Afriwood Blockbuster (720p)
+#EXTVLCOPT:network-caching=1000
+https://streamdot.broadpeak.io/cff02a74da64d145c102a2d012758398/afxpstr/AfriwoodBlockbuster/index.m3u8
+#EXTINF:0,Alankar TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
+#EXTINF:0,Alien Nation by DUST (1080p)
+#EXTVLCOPT:network-caching=1000
+https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
+#EXTINF:0,All Time Movies (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt03.tangotv.in/ALLTIMEMOVIES/index.m3u8
+#EXTINF:0,alpha Cinema (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
+#EXTINF:0,alpha Moretime (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.15plusmg.ru/memfs/3546fc09-2eba-459d-9a1f-9a2fc39e50bd.m3u8
+#EXTINF:0,Alterna TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tv.alterna.ar/stream/hls/live.m3u8
+#EXTINF:0,AMC Latin America (1280p)
+#EXTVLCOPT:network-caching=1000
+http://201.217.246.42:44310/Live/3fcb6e26785fd8d415571b26dc3cf5d3/local-76.playlist.m3u8
+#EXTINF:0,Amedia Hit (720p)
+#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Amedia_HIT_HD/index.m3u8
+#EXTINF:0,Amedia Premium (1080p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH301/index.m3u8
+#EXTINF:0,American Horrors (480p)
+#EXTVLCOPT:network-caching=1000
+http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
+#EXTINF:0,Anmol Cinema (576p)
+#EXTVLCOPT:network-caching=1000
+http://116.90.120.151:8000/play/a0j6/index.m3u8
+#EXTINF:0,Artflix Movie Classics (720p)
+#EXTVLCOPT:network-caching=1000
+https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
+#EXTINF:0,Asianet Movies (576p)
+#EXTVLCOPT:http-referrer=https://tulnit.com
+#EXTVLCOPT:network-caching=1000
+https://anet.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/asianetmovies_live_https/index.m3u8
+#EXTINF:0,Asianet Movies HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a06e/index.m3u8
+#EXTINF:0,Atrescine (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.114.57.246:4000/play/KgkA9tT2SpLYm86J/index.m3u8
+#EXTINF:0,Aurora Media Films (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
+#EXTINF:0,AXN Asia Indonesia (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn10jtedge.indihometv.com/atm/DASH/axn/manifest.mpd
+#EXTINF:0,AXN Latin America South (2160p)
+#EXTVLCOPT:network-caching=1000
+http://201.217.246.42:44310/Live/3fcb6e26785fd8d415571b26dc3cf5d3/local-77.playlist.m3u8
+#EXTINF:0,B4U Bhojpuri (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
+#EXTINF:0,B4U Kadak (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cdnb4u.wiseplayout.com/B4U_Kadak/master.m3u8
+#EXTINF:0,B4U Movies (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://amg00877-b4unew-amg00877c2-lg-in-5260.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:0,BET Cinema
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
+#EXTINF:0,Bhojpuri Cinema (720p)
+#EXTVLCOPT:network-caching=1000
+https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:0,BIZ Cinema (1080p)
+#EXTVLCOPT:network-caching=1000
+https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8
+#EXTINF:0,Bollywood Classic (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.213.31.109:90/BollywoodClassic/playlist.m3u8
+#EXTINF:0,Bollywood HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.213.31.109:90/BollywoodHD/playlist.m3u8
+#EXTINF:0,Bollywood HD Russia (576p)
+#EXTVLCOPT:network-caching=1000
+https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
+#EXTINF:0,Bom Cine (1080p)
+#EXTVLCOPT:network-caching=1000
+http://92.176.119.180:2095/play/a17f
+#EXTINF:0,Boreal (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="Movies" - Box Cinema (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d3s7x6kmqcnb6b.cloudfront.net/d/distro001a/QK2TKFREGRYXDI8IJGHW/hls3/now,-1m/m.m3u8?ads.vf=l_Bw4LbbQO8
+#EXTINF:0,Bravo Farsi TV (360p)
+#EXTVLCOPT:network-caching=1000
+https://bravoohls.wns.live/hls/stream.m3u8
+#EXTINF:0,Cafe Film
+#EXTVLCOPT:network-caching=1000
+https://cafefhls.wns.live/hls/stream.m3u8
+#EXTINF:0,Celestial Movies (576i)
+#EXTVLCOPT:network-caching=1000
+http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
+#EXTINF:0,Charge! (1080p)
+#EXTVLCOPT:network-caching=1000
+https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
+#EXTINF:0,CINDIE TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d20xuwbyc4yoag.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV-MuxIP-CINDIE/387.m3u8?ads.vf=grWTpG3NQNi
+#EXTINF:0,Cine 34 [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8
+#EXTINF:0,Cine adrenalina
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
+#EXTINF:0,Cine Cl sico
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64b9671cdac71b0008f371df.m3u8
+#EXTINF:0,Cine comedia
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f513564e4622a0007c578c0.m3u8
+#EXTINF:0,Cine Premiere
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
+#EXTINF:0,Cine Romantico (720p)
+#EXTVLCOPT:network-caching=1000
+https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011
+#EXTINF:0,Cine Sony (720p)
+#EXTVLCOPT:network-caching=1000
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+#EXTINF:0,Cine terror
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
+#EXTINF:0,Cine.Ar (1080p)
+#EXTVLCOPT:network-caching=1000
+http://201.217.246.42:44310/Live/3fcb6e26785fd8d415571b26dc3cf5d3/local-20.playlist.m3u8
+#EXTINF:0,Cinecanal South (1080p)
+#EXTVLCOPT:network-caching=1000
+http://201.217.246.42:44310/Live/3fcb6e26785fd8d415571b26dc3cf5d3/local-62.playlist.m3u8
+#EXTINF:0, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Movies" - Cinema (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd
+#EXTINF:0,Cinema
+#EXTVLCOPT:network-caching=1000
+http://catchup.videoline.ru/cinema/playlist.m3u8
+#EXTINF:0,Cinema Hausa (720p)
+#EXTVLCOPT:network-caching=1000
+https://streamdot.broadpeak.io/cff02a74da64d1459eeb779df71f0511/afxpstr/CinemaHausa/index.m3u8
+#EXTINF:0,Cinema One (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-cinemaone-dash-abscbnono/index.mpd
+#EXTINF:0,CinemaWorld (720p)
+#EXTVLCOPT:network-caching=1000
+http://103.58.160.157:8278/720-CINEMAWORLD/playlist.m3u8
+#EXTINF:0,CineMo (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-cinemo-dash-abscbnono/index.mpd
+#EXTINF:0,Cinevault 80s (720p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/ea1ab5d1-f554-4f6b-b03f-2611fcd94257/playlist.m3u8
+#EXTINF:0,Classic Cinema (240p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
+#EXTINF:0,Classic Movies Channel
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8
+#EXTINF:0,Classique TV (360p)
+#EXTVLCOPT:network-caching=1000
+https://stmv1.srvif.com/classique/classique/playlist.m3u8
+#EXTINF:0,Colors Bangla Cinema (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/1657.m3u8
+#EXTINF:0,Colors Cineplex (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.122.249.134:8000/play/a058
+#EXTINF:0,Colors Cineplex Bollywood (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/1763.m3u8
+#EXTINF:0,Colors Cineplex HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.122.249.134:8000/play/a05j
+#EXTINF:0,Colors Cineplex Superhits (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/1450.m3u8
+#EXTINF:0,Colors Gujarati Cinema (360p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/1324.m3u8
+#EXTINF:0,Colors Kannada Cinema (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/1632.m3u8
+#EXTINF:0,CTB Perth Movies (720p)
+#EXTVLCOPT:network-caching=1000
+https://movies.ctbperth.net.au/hls/stream.m3u8
+#EXTINF:0,Dhamaka Movies B4U (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-1.pishow.tv/live/235/master.m3u8
+#EXTINF:0,DiscoverFilm (720p)
+#EXTVLCOPT:network-caching=1000
+https://discoverfilm-discoverfilm-1-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:0,Dunia Sinema (1080p)
+#EXTVLCOPT:network-caching=1000
+https://unifi-live05.secureswiftcontent.com/UnifiHD/live27-1080FHD.m3u8
+#EXTINF:0,Ebony TV by Lionsgate (1080p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
+#EXTINF:0,EBS Cinema (720p)
+#EXTVLCOPT:network-caching=1000
+https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8
+#EXTINF:0,Eisei Gekijo (544p)
+#EXTVLCOPT:network-caching=1000
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs22
+#EXTINF:0,Ekran Movies
+#EXTVLCOPT:network-caching=1000
+https://ca-rt.onetv.app/EkranMovies/index-0.m3u8?token=onetv202
+#EXTINF:0,Epic Bhojpuri (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/3384.m3u8
+#EXTINF:0,ETV Cinema HD (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264_cloud_in/index.m3u8
+#EXTINF:0,Evrokino (576p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH163/index.m3u8
+#EXTINF:0,FAN (1080p)
+#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Fan/index.m3u8
+#EXTINF:0,Film4 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://80.194.62.172:50002/stream/channelid/1764271106
+#EXTINF:0,Film4 HD (1080p) [Geo-Blocked]
+#EXTVLCOPT:network-caching=1000
+https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8
+#EXTINF:0,Filmax (576p)
+#EXTVLCOPT:network-caching=1000
+https://s3.ideationtec.live/Filmax/Filmax.m3u8
+#EXTINF:0,Filmazia (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a02k/index.m3u8
+#EXTINF:0,Filmes Suspense
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
+#EXTINF:0,Filmex (Xumo) (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
+#EXTINF:0,Filmex Cl sico (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
+#EXTINF:0,FilmRise Westerns (720p)
+#EXTVLCOPT:network-caching=1000
+https://dz05z8iljgvbe.cloudfront.net/master.m3u8
+#EXTINF:0,Flicks of Fury
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
+#EXTINF:0,Forensic Files (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://pb-x9qsxrudiq9d2.akamaized.net/webvtt/v1/18584c3f3a2a4df8/88886014/master.m3u8
+#EXTINF:0,FX Movie Channel (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tvpass.org/live/FXMovieChannel/hd
+#EXTINF:0,GEM Bollywood
+#EXTVLCOPT:network-caching=1000
+https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202
+#EXTINF:0,GEM Drama
+#EXTVLCOPT:network-caching=1000
+https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202
+#EXTINF:0,GEM Drama Plus
+#EXTVLCOPT:network-caching=1000
+https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202
+#EXTINF:0,GEM Film
+#EXTVLCOPT:network-caching=1000
+https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202
+#EXTINF:0,GEM Onyx
+#EXTVLCOPT:network-caching=1000
+https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202
+#EXTINF:0,GEM Pixel
+#EXTVLCOPT:network-caching=1000
+https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8
+#EXTINF:0,GEM Rubix
+#EXTVLCOPT:network-caching=1000
+https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202
+#EXTINF:0,GEM Rubix Plus
+#EXTVLCOPT:network-caching=1000
+https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202
+#EXTINF:0,GEM TV
+#EXTVLCOPT:network-caching=1000
+https://ca-rt.onetv.app/gem/index-0.m3u8?token=onetv202
+#EXTINF:0,GEM TV Plus
+#EXTVLCOPT:network-caching=1000
+https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202
+#EXTINF:0,Ghost TV (712p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8
+#EXTINF:0,Girlfriends
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-66ba1e4446762a000855cd87.m3u8
+#EXTINF:0,Gold Star
+#EXTVLCOPT:network-caching=1000
+https://moviethls.wns.live/hls/stream.m3u8
+#EXTINF:0,Goldmines (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-2.pishow.tv/live/1459/master.m3u8
+#EXTINF:0,Goldmines 2 (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-2.pishow.tv/live/1460/master.m3u8
+#EXTINF:0,Goldmines Movies (720p)
+#EXTVLCOPT:network-caching=1000
+http://103.213.31.109:90/GoldminesMovies/playlist.m3u8
+#EXTINF:0,Grand Cinema
+#EXTVLCOPT:network-caching=1000
+https://gcinemahls.wns.live/hls/stream.m3u8
+#EXTINF:0,Gravitas Movies (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
+#EXTINF:0,GREAT! movies (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8
+#EXTINF:0,GREAT! romance (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8
+#EXTINF:0,Grjngo Western Movies (720p)
+#EXTVLCOPT:network-caching=1000
+https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
+#EXTINF:0,Groovy TV (360p)
+#EXTVLCOPT:network-caching=1000
+http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
+#EXTINF:0,Hallmark Movies & More (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
+#EXTINF:0,Hallmark Movies & Mysteries East (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tvpass.org/live/HallmarkMoviesMysteriesEast/hd
+#EXTINF:0,Harbin Movie Channel
+#EXTVLCOPT:network-caching=1000
+https://stream.hrbtv.net/yspd/playlist.m3u8
+#EXTINF:0,Hero (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
+#EXTINF:0,HITS Movies HD (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn10jtedge.indihometv.com/atm/DASH/hitsmovie/manifest.mpd
+#EXTINF:0,Hollywood HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/MGM_HD/index.m3u8
+#EXTINF:0,Home Plus
+#EXTVLCOPT:network-caching=1000
+https://homeplushls.wns.live/hls/stream.m3u8
+#EXTINF:0,ICC Plus (1080p)
+#EXTVLCOPT:network-caching=1000
+https://icchls.wns.live/hls/stream.m3u8
+#EXTINF:0,IFC East (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tvpass.org/live/IFCEast/hd
+#EXTINF:0,iFilm 2
+#EXTVLCOPT:network-caching=1000
+https://live.presstv.ir/hls/ifilm2.m3u8
+#EXTINF:0,iFilm Arabic
+#EXTVLCOPT:network-caching=1000
+https://live.presstv.ir/hls/ifilmar.m3u8
+#EXTINF:0,iFilm English
+#EXTVLCOPT:network-caching=1000
+https://live.presstv.ir/hls/ifilmen.m3u8
+#EXTINF:0,iFilm Persian
+#EXTVLCOPT:network-caching=1000
+https://live.presstv.ir/hls/ifilmfa.m3u8
+#EXTINF:0,Indiyskoye Kino
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH107/index.m3u8
+#EXTINF:0,Indywood TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
+#EXTINF:0,Itage TV (480p)
+#EXTVLCOPT:network-caching=1000
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_011/Stream/playlist.m3u8
+#EXTINF:0,J Movie (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/417.m3u8
+#EXTINF:0,Jalsha Movies HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.229.254.25:7001/play/a0dt/index.m3u8
+#EXTINF:0,Jiangxi Movie Channel
+#EXTVLCOPT:network-caching=1000
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8
+#EXTINF:0,Jilin Movie Channel
+#EXTVLCOPT:network-caching=1000
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
+#EXTINF:0,Kairali We (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/1530/master.m3u8
+#EXTINF:0,KCM (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
+#EXTINF:0,KidsFlix (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
+#EXTINF:0,Kino 24 (720p)
+#EXTVLCOPT:network-caching=1000
+http://sirius.greenhosting.ru/Kino24Ru/video.m3u8
+#EXTINF:0,Kino Barrandov (720p)
+#EXTVLCOPT:network-caching=1000
+http://83.167.253.107/hdmi1_ext
+#EXTINF:0,KinoHit (576p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH57/index.m3u8
+#EXTINF:0,Kinosemja (576p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH25/index.m3u8
+#EXTINF:0,Kinosvidanie (576p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH21/index.m3u8
+#EXTINF:0,Kinoteatr (1080p)
+#EXTVLCOPT:network-caching=1000
+https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8
+#EXTINF:0,Klasik TV (576p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://178.253.194.105/klasiktv/playlist.m3u8
+#EXTINF:0,Komsan TV [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+http://tv.cootel.com.kh:8077/streams/d/Komsan/playlist.m3u8
+#EXTINF:0,Kuriakos Cine (1080p)
+#EXTVLCOPT:network-caching=1000
+https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
+#EXTINF:0,Lifetime Movies East (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tvpass.org/live/LifetimeMoviesEast/hd
+#EXTINF:0,Maah TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://hls.maahtv.live/hls/stream.m3u8
+#EXTINF:0,Made in Hollywood
+#EXTVLCOPT:network-caching=1000
+https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
+#EXTINF:0,Maha Movie (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-6.pishow.tv/live/10007/master.m3u8
+#EXTINF:0,Manoranjan Grand (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-1.pishow.tv/live/1011/master.m3u8
+#EXTINF:0,Manoranjan Movies (720p)
+#EXTVLCOPT:network-caching=1000
+http://103.213.31.109:90/ManoranjanMovies/playlist.m3u8
+#EXTINF:0,Maverick Black Cinema (1080p)
+#EXTVLCOPT:network-caching=1000
+https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:0,MAX4 (576p)
+#EXTVLCOPT:network-caching=1000
+http://146.59.85.40:89/max4/index.m3u8
+#EXTINF:0,Max Movies (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.maxtn.in/maxmovies/maxmovies/index.m3u8
+#EXTINF:0,MBC Bollywood (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:0,MBC+ Drama (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+#EXTINF:0,MCI Televisi n (1080p)
+#EXTVLCOPT:network-caching=1000
+https://video.ejeserver.com/live/mcitelevision.m3u8
+#EXTINF:0,Mega Cine TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
+#EXTINF:0,Memorias TV Film (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://video.xtrematv.com:3725/live/memoriasfilmlive.m3u8
+#EXTINF:0,Meta Film TV
+#EXTVLCOPT:network-caching=1000
+https://metafilmhls.wns.live/hls/stream.m3u8
+#EXTINF:0,MH One Movies (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt03.tangotv.in/MHONEMOVIE/index.m3u8
+#EXTINF:0,Mix Hollywood (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+#EXTINF:0,MNX HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a05u/index.m3u8
+#EXTINF:0,Movie Bangla
+#EXTVLCOPT:network-caching=1000
+http://alvetv.com/moviebanglatv/8080/index.m3u8
+#EXTINF:0, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Movies" - MovieBox (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://cdn4.skygo.mn/live/disk1/Moviebox/DASH-FTA/Moviebox.mpd
+#EXTINF:0,MOVIEDOME (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-615c1e5ce3039400070a0547.m3u8
+#EXTINF:0,Movieplex (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/MOVIEPLEX/index.m3u8
+#EXTINF:0,Movies Action (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shls-live-enc.edgenextcdn.net/out/v1/46079e838e65490c8299f902a7731168/index.m3u8
+#EXTINF:0,Movies Now + (1080p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a05t/index.m3u8
+#EXTINF:0,Movies Now HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.161.153.165:8000/play/mnh/index.m3u8
+#EXTINF:0,Movies Thriller (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shls-live-enc.edgenextcdn.net/out/v1/f6d718e841f8442f8374de47f18c93a7/index.m3u8
+#EXTINF:0,Movies! (480p)
+#EXTVLCOPT:network-caching=1000
+https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8
+#EXTINF:0,MovieSmart Turk (576p)
+#EXTVLCOPT:network-caching=1000
+http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174
+#EXTINF:0,Moviesphere (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6401d85a49839300087b116c.m3u8
+#EXTINF:0,MovieSphere (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
+#EXTINF:0,MovieSphere AU (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
+#EXTINF:0,MovieSphere by Lionsgate
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8
+#EXTINF:0,MovieSphere UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:0,Movify Kino (576p)
+#EXTVLCOPT:http-referrer=https://void.greenhosting.ru/
+#EXTVLCOPT:network-caching=1000
+https://void.greenhosting.ru/MovifyKino_Mpeg4/index.m3u8
+#EXTINF:0, like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Movies" - My Cinema [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8
+#EXTINF:0, like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Movies" - My Cinema Europe [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8
+#EXTINF:0,MyTime Movie Network (1080p)
+#EXTVLCOPT:network-caching=1000
+https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:0,MyTime Movie Network (1080p)
+#EXTVLCOPT:network-caching=1000
+https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
+#EXTINF:0,MyTime Movie Network Brazil (720p)
+#EXTVLCOPT:network-caching=1000
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
+#EXTINF:0,MyTime Movie Network Mexico (720p)
+#EXTVLCOPT:network-caching=1000
+https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
+#EXTINF:0,MyTime movie network Spain (1080p)
+#EXTVLCOPT:network-caching=1000
+https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:0,NETV Toronto (720p)
+#EXTVLCOPT:network-caching=1000
+https://eu1.vectromdigital.com:1936/netvtoronto/netvtoronto/playlist.m3u8
+#EXTINF:0,NEW KMOVIES (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ads.its-newid.net/api/manifest.m3u8?tp=samsung_tvplus&channel_id=newid_343&ads.service_id=GB1700007PK
+#EXTINF:0,Newflix
+#EXTVLCOPT:network-caching=1000
+https://newfhls.wns.live/hls/stream.m3u8
+#EXTINF:0,Next HD (480p)
+#EXTVLCOPT:network-caching=1000
+https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
+#EXTINF:0,Nihon Eiga Senmon (544p)
+#EXTVLCOPT:network-caching=1000
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs23
+#EXTINF:0,Nolly Africa HD (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8
+#EXTINF:0,One TV Cinema 2 (1080p)
+#EXTVLCOPT:http-referrer=HTTP Referrer
+#EXTVLCOPT:network-caching=1000
+http://43.252.18.195:5080/live/streams/ChineseDrama.playlist.m3u8
+#EXTINF:0,Orbita Chile TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://orbitachiletv.org/hls/0/stream.m3u8
+#EXTINF:0,Oscar Movies Bhojpuri (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-4.pishow.tv/live/233/master.m3u8
+#EXTINF:0,OSN Movies Action (1080p)
+#EXTVLCOPT:network-caching=1000
+http://116.90.120.151:8000/play/a0ax/index.m3u8
+#EXTINF:0,OuterSphere (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
+#EXTINF:0,Pantalla Cl sica EC (512p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live21.bozztv.com/akamaissh101/ssh101/pantallaclasics/playlist.m3u8
+#EXTINF:0,Paramount Movie Channel
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
+#EXTINF:0,Paramount+ Picks
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8
+#EXTINF:0,Persiana Cinema
+#EXTVLCOPT:network-caching=1000
+https://cinehls.persiana.live/hls/stream.m3u8
+#EXTINF:0,Persiana Family
+#EXTVLCOPT:network-caching=1000
+https://familyhls.persiana.live/hls/stream.m3u8
+#EXTINF:0,Persiana Iranian
+#EXTVLCOPT:network-caching=1000
+https://irhls.persiana.live/hls/stream.m3u8
+#EXTINF:0,Persiana Korea
+#EXTVLCOPT:network-caching=1000
+https://korhls.persiana.live/hls/stream.m3u8
+#EXTINF:0,Persiana Latino
+#EXTVLCOPT:network-caching=1000
+https://latinohls.persiana.live/hls/stream.m3u8
+#EXTINF:0,Persiana Plus
+#EXTVLCOPT:network-caching=1000
+https://euhls.persiana.live/hls/stream.m3u8
+#EXTINF:0,Pitaara (720p)
+#EXTVLCOPT:network-caching=1000
+https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-583798/playlist.m3u8
+#EXTINF:0,Pluto TV Action
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dbfeb961b411c00090b52b3.m3u8
+#EXTINF:0,Pluto TV Action
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8
+#EXTINF:0,Pluto TV Cine Cl ssicos
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+#EXTINF:0,Pluto TV Cine Drama
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
+#EXTINF:0,Pluto TV Cine Fam lia
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8
+#EXTINF:0,Pluto TV Cine Romance
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8
+#EXTINF:0,Pluto TV Cine Sucessos
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
+#EXTINF:0,Pluto TV Cine Terror
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
+#EXTINF:0,Pluto TV Crime Drama
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65a6a7a00c7ff50008cba07b.m3u8
+#EXTINF:0,Pluto TV Crime Movies
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f4d8594eb979c0007706de7.m3u8
+#EXTINF:0,Pluto TV Cult Films
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8
+#EXTINF:0,Pluto TV Cult Films
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5c665db3e6c01b72c4977bc2.m3u8
+#EXTINF:0,Pluto TV Drama
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ddf91149880d60009d35d27.m3u8
+#EXTINF:0,Pluto TV Drama
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5b4e92e4694c027be6ecece1.m3u8
+#EXTINF:0,Pluto TV Fic  o Cient fica
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
+#EXTINF:0,Pluto TV Filmes A  o
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
+#EXTINF:0,Pluto TV Filmes Nacionais
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
+#EXTINF:0,Pluto TV Horror
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8
+#EXTINF:0,Pluto TV Horror
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62f4f4b88157cf00075c22db.m3u8
+#EXTINF:0,Pluto TV Horror
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-61c09e3ac210ed0007606620.m3u8
+#EXTINF:0,Pluto TV Horror
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6267d4d1fb694f0007a6af0e.m3u8
+#EXTINF:0,Pluto TV Horror
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-612cda102f5f18000705e0bf.m3u8
+#EXTINF:0,Pluto TV Horror
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8
+#EXTINF:0,Pluto TV Kultfilme
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dde47b63585b500099f74ec.m3u8
+#EXTINF:0,Pluto TV Movies
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8
+#EXTINF:0,Pluto TV Movies
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8
+#EXTINF:0,Pluto TV Reaction
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-617b37b361e0fd0008cfd8c5.m3u8
+#EXTINF:0,Pluto TV Romance
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5a66795ef91fef2c7031c599.m3u8
+#EXTINF:0,Pluto TV Spotlight
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ba3fb9c4b078e0f37ad34e8.m3u8
+#EXTINF:0,Pluto TV Staff Picks
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f4d863b98b41000076cd061.m3u8
+#EXTINF:0,Pluto TV Terror
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5c6dc88fcd232425a6e0f06e.m3u8
+#EXTINF:0,Pluto TV Thriller
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5e1efdbf90ba3e0009d99082.m3u8
+#EXTINF:0,Pluto TV Thrillers
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dbfedccc563080009b60f4a.m3u8
+#EXTINF:0,Pluto TV Thrillers
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5b4e69e08291147bd04a9fd7.m3u8
+#EXTINF:0,Pluto TV Westerns
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5d4bdb635ce813b38639e6a3.m3u8
+#EXTINF:0,Pluto TV Westerns
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8
+#EXTINF:0,Pravah Picture HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a06f/index.m3u8
+#EXTINF:0,Pro100TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://sirius.greenhosting.ru/Pro100tvRu/video.m3u8
+#EXTINF:0,Public Movies (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/PUBLICMOVIES/index.m3u8
+#EXTINF:0,QTV-3
+#EXTVLCOPT:network-caching=1000
+http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8
+#EXTINF:0,Rai Movie (576p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002
+#EXTINF:0,Raj Digital Plus (1080p)
+#EXTVLCOPT:network-caching=1000
+https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8
+#EXTINF:0,Rakuten Top Movies UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://0145451975a64b35866170fd2e8fa486.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5987/master.m3u8
+#EXTINF:0,Rakuten TV Action Movies Austria (720p)
+#EXTVLCOPT:network-caching=1000
+https://0f846627524f4dd2995e93581379db82.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenActionMovies-1/playlist.m3u8
+#EXTINF:0,Rakuten TV Action Movies Finland (1080p)
+#EXTVLCOPT:network-caching=1000
+https://bca5a421a70c46ad911efd0a4767c4bf.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6075/master.m3u8
+#EXTINF:0,Rakuten TV Action Movies Germany (1080p)
+#EXTVLCOPT:network-caching=1000
+https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6066/master.m3u8
+#EXTINF:0,Rakuten TV Action Movies Italy (1080p)
+#EXTVLCOPT:network-caching=1000
+https://87f2e2e5e7624e3bad85da1ca2ed31a7.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6067/master.m3u8
+#EXTINF:0,Rakuten TV Action Movies Spain (1080p)
+#EXTVLCOPT:network-caching=1000
+https://a9c57ec7ec5e4b7daeacc6316a0bb404.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6069/master.m3u8
+#EXTINF:0,Rakuten TV Action Movies UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8
+#EXTINF:0,Rakuten TV Comedy Movies Austria (720p)
+#EXTVLCOPT:network-caching=1000
+https://7ed752b220a441b7b22bdf697c6c4df8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenComedyMovies-1/playlist.m3u8
+#EXTINF:0,Rakuten TV Comedy Movies Finland (1080p)
+#EXTVLCOPT:network-caching=1000
+https://a300af98e00746e2acf2346f43e47bd1.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6191/master.m3u8
+#EXTINF:0,Rakuten TV Comedy Movies Germany (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ecac08c9e2214375b907d6825aaf9a01.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6182/master.m3u8
+#EXTINF:0,Rakuten TV Comedy Movies Italy (1080p)
+#EXTVLCOPT:network-caching=1000
+https://b8bc6c4b9be64bd6aeb3b92aa8521ed4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6184/master.m3u8
+#EXTINF:0,Rakuten TV Comedy Movies Spain (1080p)
+#EXTVLCOPT:network-caching=1000
+https://71db867f03ce4d71a29e92155f07ab87.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6180/master.m3u8
+#EXTINF:0,Rakuten TV Comedy Movies UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://9be783d652cd4b099cf63e1dc134c4a3.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6181/master.m3u8
+#EXTINF:0,Rakuten TV Drama Movies Austria (720p)
+#EXTVLCOPT:network-caching=1000
+https://df1aa472ff5b4780a8d91fe319778b4d.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenTVShows-1/playlist.m3u8
+#EXTINF:0,Rakuten TV Drama Movies Finland (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d7e8ee3c924d4305a0c1840fe94c5d36.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6102/master.m3u8
+#EXTINF:0,Rakuten TV Drama Movies Germany (1080p)
+#EXTVLCOPT:network-caching=1000
+https://968754c2483045c1a9a7f677caec35b6.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6096/master.m3u8
+#EXTINF:0,Rakuten TV Drama Movies Italy (1080p)
+#EXTVLCOPT:network-caching=1000
+https://f84e0b1628464fab846160df957f269e.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6094/master.m3u8
+#EXTINF:0,Rakuten TV Drama Movies Spain (1080p)
+#EXTVLCOPT:network-caching=1000
+https://a7089c89d85f453d850c4a1518b43076.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6092/master.m3u8
+#EXTINF:0,Rakuten TV Drama Movies UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://fee09fd665814f51b939b6d106cf5f66.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6093/master.m3u8
+#EXTINF:0,Rakuten TV Family Movies Austria (720p)
+#EXTVLCOPT:network-caching=1000
+https://9fa8baba055e4a52b0a8d1ae7d78bed8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenFamily-1/playlist.m3u8
+#EXTINF:0,Rakuten TV Family Movies Finland (1080p)
+#EXTVLCOPT:network-caching=1000
+https://758ee983d61e400381dea6fa8154f4e0.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6227/master.m3u8
+#EXTINF:0,Rakuten TV Family Movies Germany (1080p)
+#EXTVLCOPT:network-caching=1000
+https://af230031eeac45f3b78d4f8a13265105.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6209/master.m3u8
+#EXTINF:0,Rakuten TV Family Movies Italy (1080p)
+#EXTVLCOPT:network-caching=1000
+https://3315fc3e7276420f895e19cf807dbee1.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6215/master.m3u8
+#EXTINF:0,Rakuten TV Family Movies Spain (1080p)
+#EXTVLCOPT:network-caching=1000
+https://b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6205/master.m3u8
+#EXTINF:0,Rakuten TV Family Movies UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8
+#EXTINF:0,Rakuten TV Family Switzerland (720p)
+#EXTVLCOPT:network-caching=1000
+https://a24daf1125344b9cab66eed2fcff8821.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-ch_RakutenFamily-1/playlist.m3u8
+#EXTINF:0,Rakuten TV Nordic Films (1080p)
+#EXTVLCOPT:network-caching=1000
+https://4aa9ef08b70d4b0c8f3519c5950b1930.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6303/master.m3u8
+#EXTINF:0,Rakuten TV Top Movies Finland (1080p)
+#EXTVLCOPT:network-caching=1000
+https://1d1b0d4cb6ae4c31985d13221795695b.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6057/master.m3u8
+#EXTINF:0,Rakuten TV Top Movies Germany (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cbb622b29f5d43b598991f3fa19de291.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5985/master.m3u8
+#EXTINF:0,Rakuten TV Top Movies Italy (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d4a4999341764c67a67e9ec9eb3790ab.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5984/master.m3u8
+#EXTINF:0,Rakuten TV Top Movies Spain (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ff335120300e4742a2b135ee9a9e7df8.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5983/master.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="Movies" - Revry Her (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/revry-her/playlist.m3u8?ads.vf=j5eHovd50EC
+#EXTINF:0,Rodnoe Kino (576p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH23/index.m3u8
+#EXTINF:0,Roja Movies (1080p)
+#EXTVLCOPT:network-caching=1000
+https://stream.rojatv.cloud/rojatv/rojatv/index.m3u8
+#EXTINF:0,Romedy Now (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.157.248.140:8000/play/a015/index.m3u8
+#EXTINF:0,Rotana Cinema Egypt (1080p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTVLCOPT:network-caching=1000
+https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:0,Rotana Cinema KSA (1080p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTVLCOPT:network-caching=1000
+https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:0,RTSH Shqip (1080p)
+#EXTVLCOPT:network-caching=1000
+http://178.33.11.6:8696/live/rtshshqip/playlist.m3u8
+#EXTINF:0,Runtime Espanol (720p)
+#EXTVLCOPT:network-caching=1000
+https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
+#EXTINF:0,ServusTV (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://stv-live.akamaized.net/hls/live/2031011/lingeoSTVATwebPri/master.m3u8
+#EXTINF:0,Shemaroo Filmi Gaane (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.213.31.109:90/ShemarooFilmiGaane/playlist.m3u8
+#EXTINF:0,Shemaroo Josh (720p)
+#EXTVLCOPT:network-caching=1000
+https://airtelapp.shemaroo.com/shemarooChumbakTV/smil:shemarooChumbakTVadp.smil/playlist.m3u8
+#EXTINF:0,Shubh Cinema TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
+#EXTINF:0,SL 1
+#EXTVLCOPT:network-caching=1000
+https://slonehls.wns.live/hls/stream.m3u8
+#EXTINF:0,SL 2
+#EXTVLCOPT:network-caching=1000
+https://sltwohls.wns.live/hls/stream.m3u8
+#EXTINF:0,Sony Canal Novelas
+#EXTVLCOPT:network-caching=1000
+https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8
+#EXTINF:0,Sony Max 2 (576p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a00z/index.m3u8
+#EXTINF:0,Sony Max HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.122.249.134:8000/play/a05a
+#EXTINF:0,Sony One Favoris (1080p)
+#EXTVLCOPT:network-caching=1000
+https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
+#EXTINF:0,Sony One Hits Action (1080p)
+#EXTVLCOPT:network-caching=1000
+https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
+#EXTINF:0,Sony One Hits Comedie (1080p)
+#EXTVLCOPT:network-caching=1000
+https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
+#EXTINF:0,Sony Pix HD (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://sl.vodep39240327.workers.dev/channel/SONY%20PIX%20HD.m3u8
+#EXTINF:0,Sony Wah (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://sl.vodep39240327.workers.dev/channel/SONY%20WAH.m3u8
+#EXTINF:0,South Station (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
+#EXTINF:0,Squirrel (1080p)
+#EXTVLCOPT:network-caching=1000
+http://92.176.119.180:2095/play/a1ey
+#EXTINF:0,Star 2 (544p)
+#EXTVLCOPT:network-caching=1000
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs27
+#EXTINF:0,Star 3 (544p)
+#EXTVLCOPT:network-caching=1000
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs28
+#EXTINF:0,Star Channel Latin America South (1080p)
+#EXTVLCOPT:network-caching=1000
+http://201.217.246.42:44310/Live/3fcb6e26785fd8d415571b26dc3cf5d3/local-68.playlist.m3u8
+#EXTINF:0,Star Gold 2 (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.253.18.58:8000/play/a00r
+#EXTINF:0,Star Gold HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a01b/index.m3u8
+#EXTINF:0,Star Gold Romance (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.253.18.58:8000/play/a017
+#EXTINF:0,Star Gold Select HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.253.18.58:8000/play/a02u
+#EXTINF:0,Star Gold Thrills (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.253.18.58:8000/play/a00o
+#EXTINF:0,Star Maa Movies HD (1080p)
+#EXTVLCOPT:http-referrer=https://tulnit.com
+#EXTVLCOPT:network-caching=1000
+https://anet.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/maamovies_live_https/index.m3u8
+#EXTINF:0,Star Movies HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a01f/index.m3u8
+#EXTINF:0,Star Movies Select HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a01g/index.m3u8
+#EXTINF:0,Star Tamil Television (360p)
+#EXTVLCOPT:network-caching=1000
+https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=
+#EXTINF:0,Star Utsav Movies (576p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a059/index.m3u8
+#EXTINF:0,START Air
+#EXTVLCOPT:network-caching=1000
+https://livetv.mylifeisgood.net.ru/channels/strwc.m3u8
+#EXTINF:0,START World
+#EXTVLCOPT:network-caching=1000
+https://livetv.mylifeisgood.net.ru/channels/strvf.m3u8
+#EXTINF:0,Studio One + (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-1.pishow.tv/live/276/master.m3u8
+#EXTINF:0,Suriyan TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://stream.sscloud7.com/live/suriyantv/index.m3u8
+#EXTINF:0,T2 Movies
+#EXTVLCOPT:network-caching=1000
+https://ca-rt.onetv.app/T2Movies/index-0.m3u8?token=onetv202
+#EXTINF:0,Tamasha
+#EXTVLCOPT:network-caching=1000
+https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
+#EXTINF:0,TF1 Series Films (1080p) [Geo-Blocked]
+#EXTVLCOPT:network-caching=1000
+https://viamotionhsi.netplus.ch/live/eds/hd1/browser-HLS8/hd1.m3u8
+#EXTINF:0,Thalaa TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2069c593-3c07-4d62-9d44-746be5c3a5d6/manifest.m3u8
+#EXTINF:0,The Film Detective (720p)
+#EXTVLCOPT:network-caching=1000
+https://cinedigm-entertainment-corp-thefilmdetective-1-us.ono.wurl.tv/playlist.m3u8
+#EXTINF:0,The Movie Club (1080p)
+#EXTVLCOPT:network-caching=1000
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
+#EXTINF:0,The Movie Club +2 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
+#EXTINF:0,Thrill (540p)
+#EXTVLCOPT:network-caching=1000
+https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
+#EXTINF:0,Tolly TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/13b5735d-52c3-4be0-853d-e0ec0127e708/manifest.m3u8
+#EXTINF:0,TV 21 (576p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH145/index.m3u8
+#EXTINF:0,TV Land Drama
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8
+#EXTINF:0,TVCARiB Cinema (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8
+#EXTINF:0,TVS Drive In Movie (360p)
+#EXTVLCOPT:network-caching=1000
+https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
+#EXTINF:0,TVS Film Noir Network (720p)
+#EXTVLCOPT:network-caching=1000
+https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
+#EXTINF:0,Universal Cinema (480p)
+#EXTVLCOPT:network-caching=1000
+http://190.2.212.209:8050/play/a0q3
+#EXTINF:0,Universal Comedy (480p)
+#EXTVLCOPT:network-caching=1000
+http://190.2.212.209:8050/play/a0q4
+#EXTINF:0,USA Network East (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tvpass.org/live/USANetworkEast/hd
+#EXTINF:0,Veo7 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://92.176.119.180:2095/play/a1f1
+#EXTINF:0,Viasat Kino (576p)
+#EXTVLCOPT:network-caching=1000
+http://89.254.128.5:22280/viasat_kino/index.m3u8
+#EXTINF:0,Viasat Kino Action (576p)
+#EXTVLCOPT:network-caching=1000
+http://89.254.128.5:22280/viasat_kino_action/index.m3u8
+#EXTINF:0,Victor Valley Movies (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://2-fss-2.streamhoster.com/pl_138/201950-5317556-1/playlist.m3u8
+#EXTINF:0,Vijay Super HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a06c/index.m3u8
+#EXTINF:0,viju TV1000 (576p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH141/index.m3u8
+#EXTINF:0,viju TV1000 action (576p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH143/index.m3u8
+#EXTINF:0,viju TV1000 russkoe (576p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH139/index.m3u8
+#EXTINF:0,viju+ Megahit (1080p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH313/index.m3u8
+#EXTINF:0,viju+ Premiere (1080p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH315/index.m3u8
+#EXTINF:0,Wildside TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://versatile-wildsidetv-1-fr.samsung.wurl.tv/playlist.m3u8
+#EXTINF:0,WOWOW Cinema (544p)
+#EXTVLCOPT:network-caching=1000
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs07
+#EXTINF:0,Wu Tang Collection (720p)
+#EXTVLCOPT:network-caching=1000
+https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
+#EXTINF:0,Xtrema Accion
+#EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1434
+#EXTVLCOPT:network-caching=1000
+https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+#EXTINF:0,Xtrema Cine Clasico
+#EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1460
+#EXTVLCOPT:network-caching=1000
+https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
+#EXTINF:0,Xtrema Terror
+#EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1456
+#EXTVLCOPT:network-caching=1000
+https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
+#EXTINF:0,ZB Cinema (720p)
+#EXTVLCOPT:network-caching=1000
+https://server.zillarbarta.com/ZBCINEMA/index.m3u8
+#EXTINF:0,Zee Action (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/488.m3u8
+#EXTINF:0,Zee Biskope (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.154.3.101:5001/live/559.m3u8
+#EXTINF:0,Zee Bollymovies (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://amg17931-zee-amg17931c8-samsung-th-6526.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:0,Zee Bollymovies Australia (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://amg17931-zee-amg17931c8-samsung-au-8871.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:0,Zee Bollywood (576p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a01q/index.m3u8
+#EXTINF:0,Zee Cinema APAC (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://amg17931-zee-amg17931c5-samsung-au-8873.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:0,Zee Cinema HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/165.m3u8
+#EXTINF:0,Zee Cinemalu (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/413.m3u8
+#EXTINF:0,Zee Cinemalu HD (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/ZeeCinemaluHD/index.m3u8
+#EXTINF:0,Zee South Flix (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8
+#EXTINF:0,Zee Talkies HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/1358.m3u8
+#EXTINF:0,Zee Thirai HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://149.71.34.166:8000/play/a06d/index.m3u8
+#EXTINF:0,Zylo Cine Friki (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
+#EXTINF:0,Zylo Cin  Nanar (1080p)
+#EXTVLCOPT:network-caching=1000
+https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:0,Zylo Cine Western (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
+#EXTINF:0,Zylo Cin  Western (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
+#EXTINF:0,Zylo Emotion' L (1080p)
+#EXTVLCOPT:network-caching=1000
+https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
+#EXTINF:0,Zylo ScreamIN (1080p)
+#EXTVLCOPT:network-caching=1000
+https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://autopilot.catcast.tv/content/38720/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://streaming.thestream.cyou/live/44.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Illusion_plus/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Kineko_HD/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://kino-1.catcast.tv/content/38617/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Kino_TV_HD/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Kinopokaz/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Kineko/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://live.15plusmg.ru/memfs/f983b507-a170-41a9-85a9-d9afc6cba9c1.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://catchup.videoline.ru/asvtv/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Russkiy_Bestseller/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Russkiy_Detektiv/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Russkiy_illusion/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Russkiy_Roman_HD/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://cityeden.catcast.tv/content/34393/index.m3u8#EXTINF:0,2GB Sydney (1080p)
+#EXTVLCOPT:network-caching=1000
+https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
+#EXTINF:0,3AW Melbourne (1080p)
+#EXTVLCOPT:network-caching=1000
+https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
+#EXTINF:0,3Cat Exclusiu 1 (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://directes-tv-cat.3catdirectes.cat/live-content/oca1-hls/master.m3u8
+#EXTINF:0,3Cat Exclusiu 2 (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://directes-tv-cat.3catdirectes.cat/live-content/oca2-hls/master.m3u8
+#EXTINF:0,3Cat Exclusiu 3 (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://directes-tv-cat.3catdirectes.cat/live-content/oca3-hls/master.m3u8
+#EXTINF:7200,3CatInfo (1080p)
+#EXTVLCOPT:network-caching=1000
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+#EXTINF:0,4DmásNoticias TV (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8
+#EXTINF:0,4TV News (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-4.pishow.tv/live/1007/master.m3u8
+#EXTINF:0,6PR Perth (1080p)
+#EXTVLCOPT:network-caching=1000
+https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
+#EXTINF:0,6 TV Telugu (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-1.pishow.tv/live/232/master.m3u8
+#EXTINF:0,10 TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-1.pishow.tv/live/391/master.m3u8
+#EXTINF:0,13 Siam Thai (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.x2.co.th/live/13livetv-th.m3u8
+#EXTINF:0,22Scope News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://thelegitpro.in/HDlive/22scope/index.fmp4.m3u8
+#EXTINF:0,24/7 Canal de Noticias
+#EXTVLCOPT:network-caching=1000
+https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
+#EXTINF:0,24KZ
+#EXTVLCOPT:network-caching=1000
+https://tvcdn01.oktv.kz/tv/24kz/index.m3u8
+#EXTINF:0,24 News (576p)
+#EXTVLCOPT:network-caching=1000
+https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
+#EXTINF:0, like Gecko Chrome/76.0.3809.25 Safari/537.36" group-title="News" - 24 TV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 Macintosh; Intel Mac OS X 10_14_5 AppleWebKit/537.36 KHTML, like Gecko Chrome/76.0.3809.25 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8
+#EXTINF:0,24 #EXTVLCOPT:network-caching=1000
+https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
+#EXTINF:0,30A Georgia Hollywood Review TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://30a-tv.com/gh.m3u8
+#EXTINF:0,30A Lionel Nation TV
+#EXTVLCOPT:network-caching=1000
+https://30a-tv.com/ln.m3u8
+#EXTINF:0,30A Loomered TV
+#EXTVLCOPT:network-caching=1000
+https://30a-tv.com/loomer.m3u8
+#EXTINF:0,92 News HD (720p)
+#EXTVLCOPT:network-caching=1000
+http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
+#EXTINF:0,99TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-1.pishow.tv/live/1211/master.m3u8
+#EXTINF:0,100% News (576p)
+#EXTVLCOPT:network-caching=1000
+http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
+#EXTINF:0,101tv Malaga
+#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
+#EXTVLCOPT:network-caching=1000
+https://liveingesta318.cdnmedia.tv/101weblive/smil:malaga.smil/playlist.m3u8
+#EXTINF:0,360° #EXTVLCOPT:network-caching=1000
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+#EXTINF:0,360 TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+#EXTINF:0,:24 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://88.212.15.27/live/test_trojka_25p/playlist.m3u8
+#EXTINF:0, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36" group-title="News" - A24 (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
+#EXTINF:0,A24 Paraguay
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/6.m3u8
+#EXTINF:0,A Türk Izmir (360p)
+#EXTVLCOPT:network-caching=1000
+https://vdo.digitalbox.xyz:3807/stream/play.m3u8
+#EXTINF:0,AA Live (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://mtulqxgomrllive.mediatriple.net/mtulqxgomrllive/broadcast_59f9c0c785b88.smil/playlist.m3u8
+#EXTINF:0,Aaj News (576p)
+#EXTVLCOPT:network-caching=1000
+http://115.42.65.142:9981/stream/channelid/750987367
+#EXTINF:0,Aaj Tak (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.213.31.109:90/AajtakHD/playlist.m3u8
+#EXTINF:0,Aaj Tak HD (1080p)
+#EXTVLCOPT:network-caching=1000
+https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
+#EXTINF:0,Abante TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
+#EXTINF:0,Abb Takk (576p)
+#EXTVLCOPT:network-caching=1000
+http://115.42.65.142:9981/stream/channelid/852828604
+#EXTINF:0,ABC 2 Baltimore MD (WMAR) (720p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/c28d1ca8-9467-4798-81dc-09c1d6e90be1/playlist.m3u8
+#EXTINF:0,ABC 6 Indianapolis IN (WRTV) (720p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/bc9ff1c7-4dc1-4e36-9ef0-25b28c595ada/playlist.m3u8
+#EXTINF:0,ABC 9 Manchester NH (WMUR-TV) (720p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/b77ffe96-c5d1-43a7-8687-306ff244d725/playlist.m3u8
+#EXTINF:0,ABC 9 Orlando FL (WFTV) (720p)
+#EXTVLCOPT:network-caching=1000
+https://amg00327-coxmediagroup-wftvbreaking-ono-hec7b.amagi.tv/playlist/amg00327-coxmediagroup-wftvbreaking-ono/playlist.m3u8
+#EXTINF:0,ABC 27 Tallahassee FL (WTXL) (720p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/e739361e-fa12-4cac-92f3-e0dbf332cd88/playlist.m3u8
+#EXTINF:0,ABC (WPLG-DT1) Miami FL (720p)
+#EXTVLCOPT:network-caching=1000
+https://pubads.g.doubleclick.net/ssai/event/tQD6w9OJQVOobcyV3Dammw/master.m3u8
+#EXTINF:0,ABC News (720p)
+#EXTVLCOPT:network-caching=1000
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:0,ABC News Live (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
+#EXTINF:0,ABC News Live 1 (720p)
+#EXTVLCOPT:network-caching=1000
+https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master_4000.m3u8
+#EXTINF:0,ABC News Live 2 (720p)
+#EXTVLCOPT:network-caching=1000
+https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master_4000.m3u8
+#EXTINF:0,ABC News Live 3 (720p)
+#EXTVLCOPT:network-caching=1000
+https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master_4000.m3u8
+#EXTINF:0,ABC News Live 4 (720p)
+#EXTVLCOPT:network-caching=1000
+https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master_4000.m3u8
+#EXTINF:0,ABC News Live 5 (720p)
+#EXTVLCOPT:network-caching=1000
+https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master_4000.m3u8
+#EXTINF:0,ABC News Live 6 (720p)
+#EXTVLCOPT:network-caching=1000
+https://abcnews-streams.akamaized.net/hls/live/2023565/abcnewshudson6/master_4000.m3u8
+#EXTINF:0,ABC News Live 7 (720p)
+#EXTVLCOPT:network-caching=1000
+https://abcnews-streams.akamaized.net/hls/live/2023566/abcnewshudson7/master_4000.m3u8
+#EXTINF:0,ABC News Live 8 (720p)
+#EXTVLCOPT:network-caching=1000
+https://abcnews-streams.akamaized.net/hls/live/2023567/abcnewshudson8/master_4000.m3u8
+#EXTINF:0,ABC News Live 9 (720p)
+#EXTVLCOPT:network-caching=1000
+https://abcnews-streams.akamaized.net/hls/live/2023568/abcnewshudson9/master_4000.m3u8
+#EXTINF:0,ABC News Live 10 (720p)
+#EXTVLCOPT:network-caching=1000
+https://abcnews-streams.akamaized.net/hls/live/2023569/abcnewshudson10/master_4000.m3u8
+#EXTINF:0,ABC WWAY 3
+#EXTVLCOPT:network-caching=1000
+https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8
+#EXTINF:0,ABC-TV Paraguay
+#EXTVLCOPT:http-referrer=https://www.abc.com.py/
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - ABN Andhra Jyoti (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d18a8tqmogafg2.cloudfront.net/abnandhrajyothy/playlist.m3u8
+#EXTINF:0,ABN News (1080p)
+#EXTVLCOPT:network-caching=1000
+http://115.42.65.142:9981/stream/channelid/966869781
+#EXTINF:0,ABP Ananda (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
+#EXTINF:0,ABP Asmita (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
+#EXTINF:0,ABP Ganga (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - ABP Majha (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/abp-majha/master.m3u8?ads.vf=GrYsIxoBPri
+#EXTINF:0,ABP News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - ABP Sanjha (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/abp-sanjha/master.m3u8?ads.vf=pLnwLviYDD0
+#EXTINF:0,Acento TV
+#EXTVLCOPT:http-referrer=https://acentotv01.streamprolive.com/i/cp/hls/player.html
+#EXTVLCOPT:network-caching=1000
+https://acentotv01.streamprolive.com/hls/live.m3u8
+#EXTINF:0,Actualidad 360 (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://amg01821-lovetv-amg01821c27-lg-es-6726.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-lovenews-lges/playlist.m3u8
+#EXTINF:0,ADN 40 (720p)
+#EXTVLCOPT:network-caching=1000
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+#EXTINF:0,Adnkronos (720p)
+#EXTVLCOPT:network-caching=1000
+https://5e73cf528f404.streamlock.net/GR_sport/livestream/playlist.m3u8
+#EXTINF:0,Advocate Broadcasting Network (576p)
+#EXTVLCOPT:network-caching=1000
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_045/Stream/playlist.m3u8
+#EXTINF:0,Afghanistan International (720p)
+#EXTVLCOPT:network-caching=1000
+https://hls.afintl.com/hls/stream.m3u8
+#EXTINF:0,Africa 24 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
+#EXTINF:0,Africa 24 English (1080p)
+#EXTVLCOPT:network-caching=1000
+https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
+#EXTINF:0,Africa 24 Sport (1080p)
+#EXTVLCOPT:network-caching=1000
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+#EXTINF:0,Africanews (720p)
+#EXTVLCOPT:network-caching=1000
+https://c3c275b999764df8a2dd55ffe2996818.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6576/bitok/eyJzdGlkIjoiOTU0NDAyODQtOTU0My00Yzc2LThmZjQtNDRhY2YwYmQxYTYwIiwibWt0IjoicGwiLCJjaCI6NjYwNiwicHRmIjo1fQ==/26036/africanews-en.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Africanews (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/africanews/africanews-en.m3u8?ads.vf=Cxy9froLXMW
+#EXTINF:0,Africanews French (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
+#EXTINF:0,Afrique54 TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8
+#EXTINF:0,Afrique Media (720p)
+#EXTVLCOPT:http-referrer=https://odysee.com
+#EXTVLCOPT:network-caching=1000
+https://cloud.odysee.live/content/fe06b3cdc9412e359368b2455b6ea5e93856e382/master.m3u8
+#EXTINF:0,Aik News
+#EXTVLCOPT:network-caching=1000
+https://video.primexsports.com/pnn/live/playlist.m3u8
+#EXTINF:0,AKD Calcutta News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.legitpro.co.in/cnnnews/index.m3u8
+#EXTINF:0,Akit TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://akittv-live.ercdn.net/akittv/akittv.m3u8
+#EXTINF:0,AL24 News
+#EXTVLCOPT:network-caching=1000
+https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
+#EXTINF:0,Al Alam (360p)
+#EXTVLCOPT:network-caching=1000
+https://live2.alalam.ir/alalam.m3u8
+#EXTINF:0,Al Arabiya (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+#EXTINF:0,Al Arabiya English (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
+#EXTINF:0,Al Arabiya Programs (1280p)
+#EXTVLCOPT:network-caching=1000
+https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
+#EXTINF:0,Al Araby TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
+#EXTINF:0,Al Araby TV 2 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
+#EXTINF:0,Al Ekhbariya (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
+#EXTINF:0,Al Ghad TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
+#EXTINF:0,Al Hadath (1080p)
+#EXTVLCOPT:network-caching=1000
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
+#EXTINF:0,Al Iraqia News (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://cdn.catiacast.video/abr/78054972db7708422595bc96c6e024ac/playlist.m3u8
+#EXTINF:0,Al Jazeera (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
+#EXTINF:0,Al Jazeera 2 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
+#EXTINF:0,Al Jazeera English (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:0,Al Jazeera Mubasher (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
+#EXTINF:0,Al Jazeera Mubasher 24 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
+#EXTINF:0,Al Jazeera Mubasher Broadcast 2 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
+#EXTINF:0,Al Manar (576p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://edge.fastpublish.me/live/index.m3u8
+#EXTINF:0,Al Masar TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://starmenajo.com/hls/almasar/index.m3u8
+#EXTINF:0,Al Masirah (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
+#EXTINF:0,Al Masirah Mubacher (642p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
+#EXTINF:0,Al Mayadeen (576p)
+#EXTVLCOPT:network-caching=1000
+https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
+#EXTINF:0,Al Najah News (720p)
+#EXTVLCOPT:network-caching=1000
+https://streaming.najah.edu:8443/hls/AlNajah.m3u8
+#EXTINF:0,Al Yaum TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
+#EXTINF:0,Al-Sharqiya News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://5d94523502c2d.streamlock.net/alsharqiyalive/mystream/playlist.m3u8
+#EXTINF:0,Alalam News Channel Syria (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live2.alalam.ir/live/Alalam/index.m3u8
+#EXTINF:0,Aleph News (720p)
+#EXTVLCOPT:network-caching=1000
+https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8
+#EXTINF:0,Alert (576p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8
+#EXTINF:0,Alhaqeqa Aldawlia (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://ghaasiflu.online/alhqeqa/index.m3u8
+#EXTINF:0,Alhurra (720p)
+#EXTVLCOPT:network-caching=1000
+https://mbn-ingest-worldsafe.akamaized.net/hls/live/2038900/MBN_Alhurra_Worldsafe_HLS/master.m3u8
+#EXTINF:0,Alhurra Iraq (720p)
+#EXTVLCOPT:network-caching=1000
+https://mbn-ingest-worldsafe.akamaized.net/hls/live/2038899/MBN_Iraq_Worldsafe_HLS/master.m3u8
+#EXTINF:0,Almahriah TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://starmenajo.com/hls/almahriah/index.m3u8
+#EXTINF:0,Alqanat9 TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.bestream.io:19360/alqanat9/alqanat9.m3u8
+#EXTINF:0,Altaghier TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
+#EXTINF:0,ALWifak News TV (720p)
+#EXTVLCOPT:network-caching=1000
+http://alwifaklive.info:1935/live/myStream/playlist.m3u8
+#EXTINF:0,AmarUjala (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amarujala.ottlive.co.in/amarujala/index.m3u8
+#EXTINF:0,America's Voice (720p)
+#EXTVLCOPT:network-caching=1000
+https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
+#EXTINF:0,America's Voice News (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8
+#EXTINF:0,AMX Noticias (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
+#EXTINF:0,Ananda Barta (720p)
+#EXTVLCOPT:network-caching=1000
+https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
+#EXTINF:0,ANB News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt05.tangotv.in/ANBNEWSNATIONAL/index.m3u8
+#EXTINF:0,ANC (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-anc-global-dash-abscbnono/index.mpd
+#EXTINF:0,AnewZ
+#EXTVLCOPT:network-caching=1000
+https://53be5ef2d13aa.streamlock.net/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8
+#EXTINF:0,ANN News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://legitpro.co.in/annnews/annnews/index.m3u8
+#EXTINF:0,Anshun Comprehensive News Channel
+#EXTVLCOPT:network-caching=1000
+https://hplayer1.juyun.tv/camera/154379194.m3u8
+#EXTINF:0,Anwar TV2 (720p)
+#EXTVLCOPT:http-referrer=https://odysee.com/
+#EXTVLCOPT:network-caching=1000
+https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
+#EXTINF:0,APN (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt01.tangotv.in/APN/index.m3u8
+#EXTINF:0,Apostrophe TV (1080p)
+#EXTVLCOPT:http-user-agent=curl/8.16.0
+#EXTVLCOPT:network-caching=1000
+https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
+#EXTINF:0,ARB 24
+#EXTVLCOPT:network-caching=1000
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-24.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Argus News (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/argus-news/index.m3u8?ads.vf=IvskZqDOz5G
+#EXTINF:0,Arirang TV (1080p)
+#EXTVLCOPT:network-caching=1000
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:0,Arirang TV HD
+#EXTVLCOPT:network-caching=1000
+https://dash3.antik.sk/live/test_arirang/playlist.m3u8
+#EXTINF:0,Arirang TV UN (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+#EXTINF:0,Army TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8
+#EXTINF:0,ARY News (576p)
+#EXTVLCOPT:network-caching=1000
+http://115.42.65.142:9981/stream/channelid/322092446
+#EXTINF:0,Asharq News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-news.asharq.com/asharq.m3u8
+#EXTINF:0,Asharq Radio (1080p)
+#EXTVLCOPT:network-caching=1000
+https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
+#EXTINF:0,Asianet News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8
+#EXTINF:0,Asianet Suvarna News (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://asianetnews.vgcdn.net/vglive-sk-335835/playlist.m3u8
+#EXTINF:0,Assam Talks (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt05.tangotv.in/ASSAMTALKS/index.m3u8
+#EXTINF:0,Astra TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://server.gointernet.gr/live/livestream.m3u8
+#EXTINF:0,ASTV News 1 (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+http://news1.live14.com/stream/news1.m3u8
+#EXTINF:0,Atacama Noticias (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://v2.tustreaming.cl/atacamanoticias/index.m3u8
+#EXTINF:0,ATN News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://bozztv.com/rongo/rongo-ATNNews/index.m3u8
+#EXTINF:0,ATV Argentina
+#EXTVLCOPT:network-caching=1000
+https://tv.streaming.com.bo/atvargentina/index.m3u8
+#EXTINF:0,ATV+ (720p)
+#EXTVLCOPT:network-caching=1000
+https://d2qsan2ut81n2k.cloudfront.net/live/77eece7f-8de5-4406-9f7e-7be16d81f2ce/ts:abr.m3u8
+#EXTINF:0,Awaaz India TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
+#EXTINF:0,Azerbaijan News TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8
+#EXTINF:0,Baku TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/baku-tv.m3u8
+#EXTINF:0,Bansal News (720p)
+#EXTVLCOPT:network-caching=1000
+https://8yzmq2gbdvax-hls-live.wmncdn.net/bansalnewstv1/live1.stream/playlist.m3u8
+#EXTINF:0,Baraka Television (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://stream.berosat.live:19360/baraka-hd/baraka-hd.m3u8
+#EXTINF:0,BBC Arabic (720p)
+#EXTVLCOPT:network-caching=1000
+https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
+#EXTINF:0,BBC News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_mse_v0_hevc.mpd
+#EXTINF:0,BBC News Europe (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.213.31.109:90/BBCNewsHD/playlist.m3u8
+#EXTINF:0,BBC News North America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
+#EXTINF:0,BBC Persian (720p)
+#EXTVLCOPT:network-caching=1000
+https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.mpd
+#EXTINF:0, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="News" - BDNCOM (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+#EXTVLCOPT:network-caching=1000
+https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8
+#EXTINF:0,BEK TV News (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
+#EXTINF:0,Bénin Web TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://stream.beninwebtv.bj/2/live/stream.m3u8
+#EXTINF:0,BeritaSatu (1080p)
+#EXTVLCOPT:network-caching=1000
+https://beritasatu.secureswiftcontent.com/han/beritasatu/bsatu10008r/srtoutput/manifest.m3u8
+#EXTINF:0,BFM2 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="Business;News" - BFM Business (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News" - BFM DICI Alpes du Sud (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News" - BFM DICI Haute-Provence (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News" - BFM Grand Lille (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News" - BFM Grand Littoral (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News" - BFM Lyon (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News" - BFM Marseille (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News" - BFM Nice Côte d'Azur (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News" - BFM Normandie (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News;Science" - BFM Tech & Co (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News" - BFM Toulon Var (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News" - BFM TV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE
+#EXTINF:0, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0" group-title="News" - Bharat24 (1080p)
+#EXTVLCOPT:http-referrer=https://cdn.ottlive.co.in/bharat24/embed.html
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://cdn.ottlive.co.in/bharat24/index.fmp4.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Bharat Express (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/bharat-express/index.m3u8?ads.vf=rc4w_mtwL4W
+#EXTINF:0,Bharat Samachar (480p)
+#EXTVLCOPT:network-caching=1000
+https://idvd.multitvsolution.com/idvo/bharatsamachar.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Big Tv (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/big-tv/index.m3u8?ads.vf=T2i6boC2Cna
+#EXTINF:0,Big TV 24x7 (576i)
+#EXTVLCOPT:network-caching=1000
+https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8
+#EXTINF:0,Black News Channel (1080p)
+#EXTVLCOPT:network-caching=1000
+https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8
+#EXTINF:0,Blaze Live (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8
+#EXTINF:0,BM&C News (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
+#EXTINF:0,BN Channel (720p)
+#EXTVLCOPT:http-referrer=https://youtv.live/
+#EXTVLCOPT:network-caching=1000
+https://flv.intechmedia.net/live/ch112.m3u8
+#EXTINF:0,Brian TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8
+#EXTINF:0,BRK News (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-1.pishow.tv/live/1037/master.m3u8
+#EXTINF:0,BT TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://feeds.intoday.in/bttv/itgd.m3u8
+#EXTINF:0,BTB Info (1080p)
+#EXTVLCOPT:network-caching=1000
+https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8
+#EXTINF:0,BTV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://btv.secureswiftcontent.com/han/btv/btv10005r/srtoutput/manifest.m3u8
+#EXTINF:0,BTV News (720p)
+#EXTVLCOPT:network-caching=1000
+https://live-evg2.tv360.metfone.com.kh/livetest/bayontest.stream/playlist.m3u8
+#EXTINF:0,Burkina Info TV (540p)
+#EXTVLCOPT:network-caching=1000
+http://69.64.57.208/burkinainfo/index.m3u8
+#EXTINF:0,Bursa AS TV (900p)
+#EXTVLCOPT:network-caching=1000
+https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
+#EXTINF:0,BX Inform (1080p)
+#EXTVLCOPT:network-caching=1000
+https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8
+#EXTINF:0,C5N (1080p)
+#EXTVLCOPT:network-caching=1000
+http://201.217.246.42:44310/Live/3fcb6e26785fd8d415571b26dc3cf5d3/c5n_480.m3u8
+#EXTINF:0,C9N (1080p)
+#EXTVLCOPT:network-caching=1000
+https://alba-py-c9n-c9n.stream.mediatiquestream.com/index.m3u8
+#EXTINF:0,Can TV (720p)
+#EXTVLCOPT:network-caching=1000
+http://canbroadcast.com:7000/canlican/tv.m3u8
+#EXTINF:0,Canal 1 Mar Menor-Torre Pacheco (1080p)
+#EXTVLCOPT:network-caching=1000
+https://directo.tuwebtv.es/canal1.m3u8
+#EXTINF:0,Canal 4 (480p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+http://138.117.4.70:8075/Canal04_CooTelmnbv/playlist.m3u8
+#EXTINF:0,Canal 24 Horas (720p)
+#EXTVLCOPT:network-caching=1000
+https://ztnr.rtve.es/ztnr/1694255.m3u8
+#EXTINF:0,Canal 24 Horas Canarias (720p)
+#EXTVLCOPT:network-caching=1000
+https://ztnr.rtve.es/ztnr/5473142.m3u8
+#EXTINF:0,Canal 24 Horas Catalunya (720p)
+#EXTVLCOPT:network-caching=1000
+https://ztnr.rtve.es/ztnr/4952053.m3u8
+#EXTINF:0,Canal 26 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:0,Canal 33 Tijuana (720p)
+#EXTVLCOPT:network-caching=1000
+https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8
+#EXTINF:0,Canal 38 (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
+#EXTINF:0,Canal E (720p)
+#EXTVLCOPT:network-caching=1000
+https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
+#EXTINF:0,Canal PyC (720p)
+#EXTVLCOPT:network-caching=1000
+https://live20.bozztv.com/akamaissh101/ssh101/pyctelevision/playlist.m3u8
+#EXTINF:0,Canal Sur Noticias
+#EXTVLCOPT:network-caching=1000
+https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
+#EXTINF:0,Carivision (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8
+#EXTINF:0,Catamarca TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
+#EXTINF:0,CBC News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8
+#EXTINF:0,CBS News 24/7 (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8
+#EXTINF:0,CBS News Baltimore (720p)
+#EXTVLCOPT:network-caching=1000
+https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.m3u8
+#EXTINF:0,CBS News Bay Area (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8
+#EXTINF:0,CBS News Boston (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/master.m3u8
+#EXTINF:0,CBS News Chicago (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8
+#EXTINF:0,CBS News Colorado (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-den.cbsnstream.cbsnews.com/out/v1/2e49baf2906244ecb01b07d9885fbe7a/master.m3u8
+#EXTINF:0,CBS News Detroit (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8
+#EXTINF:0,CBS News Los Angeles (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8
+#EXTINF:0,CBS News Miami (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8
+#EXTINF:0,CBS News Minnesota (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-min.cbsnstream.cbsnews.com/out/v1/76518f06941246ba810c8d175600bf74/master.m3u8
+#EXTINF:0,CBS News New York (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8
+#EXTINF:0,CBS News Philadelphia (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-phi.cbsnstream.cbsnews.com/out/v1/5c9ad3e215984b0e9ad845b335216b72/master.m3u8
+#EXTINF:0,CBS News Pittsburgh (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8
+#EXTINF:0,CBS News Sacramento (720p)
+#EXTVLCOPT:network-caching=1000
+https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8
+#EXTINF:0,CCTV+ 1 (600p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
+#EXTINF:0,CCTV+ 2 (600p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
+#EXTINF:0,CCTV-13 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn3.163189.xyz/163189/cctv13
+#EXTINF:0,CDNN 23 (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cootv.cootel.com.ni:8095/Canal23_CooTel/playlist.m3u8
+#EXTINF:0,CEACOM TV [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://eu1.servers10.com:8081/ceacom/index.m3u8
+#EXTINF:0,CGTN (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+#EXTINF:0,CGTN Arabic (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+#EXTINF:0,CGTN Español (1080p)
+#EXTVLCOPT:network-caching=1000
+https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+#EXTINF:0,CGTN Europe
+#EXTVLCOPT:network-caching=1000
+https://raw.githubusercontent.com/Sibprod/streams/main/ressources/dm/py/hls/cgtneurope.m3u8
+#EXTINF:0,CGTN Français (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8
+#EXTINF:0,CGTN #EXTVLCOPT:network-caching=1000
+https://russian-livews.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+#EXTINF:0,Channel 5 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
+#EXTINF:0,Channel 8 Kurdish (720p)
+#EXTVLCOPT:network-caching=1000
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:0,Channel 9 (540p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+http://50.7.231.221:8081/185/index.m3u8?wmsAuthSign=okad
+#EXTINF:0,Channel 24 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://bozztv.com/rongo/rongo-Channel24HD/index.m3u8
+#EXTINF:0,Channel One
+#EXTVLCOPT:network-caching=1000
+https://pemirateshls.persiana.live/hls/stream.m3u8
+#EXTINF:0,Channel Y (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+http://cdn19.live247stream.com/channely/tv/playlist.m3u8
+#EXTINF:0,Channels 24
+#EXTVLCOPT:network-caching=1000
+https://live20.bozztv.com/dvrfl06/astv/astv-channel24africa/index.m3u8
+#EXTINF:0,Channels TV
+#EXTVLCOPT:network-caching=1000
+https://cs2.push2stream.com/CHANNELSTV-DVR/playlist.m3u8
+#EXTINF:0,Chardikla Gurbaani TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8
+#EXTINF:0,Chardikla Time TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8
+#EXTINF:0,Chardikla Time TV North America (1080p)
+#EXTVLCOPT:network-caching=1000
+https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8
+#EXTINF:0,Cheddar News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://wurlcheddar.global.transmit.live/hls/689ceac9301c34d3919676f3/v1/Cheddar/samsung_us/latest/main/hls/playlist.m3u8
+#EXTINF:0,Chekad TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://go5lmqxjyawb-hls-live.5centscdn.com/Chekad/271ddf829afeece44d8732757fba1a66.sdp/chunks.m3u8
+#EXTINF:0,Chifeng Comprehensive News Chanel
+#EXTVLCOPT:network-caching=1000
+http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+#EXTINF:0,Cholusat Sur 36 (214p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+http://audiotvserver.net:1935/livemedia/cholusat/playlist.m3u8
+#EXTINF:0,Citrico TV (480p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://edge.essastream.com/citricotv/playlist.m3u8
+#EXTINF:0,City 41 (576p)
+#EXTVLCOPT:network-caching=1000
+http://163.61.227.29:8000/play/a02r/index.m3u8
+#EXTINF:0,CityNews Calgary (720p)
+#EXTVLCOPT:network-caching=1000
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
+#EXTINF:0,CityNews Edmonton
+#EXTVLCOPT:network-caching=1000
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
+#EXTINF:0,CityNews Toronto (720p)
+#EXTVLCOPT:network-caching=1000
+https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
+#EXTINF:0,CityNews Vancouver (720p)
+#EXTVLCOPT:network-caching=1000
+https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+#EXTINF:0,CNA (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live1.mediadesk.al/cnatvlive.m3u8
+#EXTINF:0,CNA (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:0,CNA International (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mediacorp-videosbclive.akamaized.net/dd724cfb0e8e4cdc921bbc4ac94614bf/ap-southeast-1/6057994443001/playlist.m3u8
+#EXTINF:0,CNBC (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:0, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Business;News" - CNBC Mongolia (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8
+#EXTINF:0,CNC
+#EXTVLCOPT:network-caching=1000
+http://live.happywatch99.com/livehd12/ade9370aadadedbee81fa5e0f228bd37.sdp/playlist.m3u8
+#EXTINF:0,CNews (1080p) [Geo-Blocked]
+#EXTVLCOPT:network-caching=1000
+https://viamotionhsi.netplus.ch/live/eds/itele/browser-HLS8/itele.m3u8
+#EXTINF:0,Cnews Bharat (720p)
+#EXTVLCOPT:network-caching=1000
+https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
+#EXTINF:0,Conecta2TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live.obslivestream.com/conecta2/index.m3u8
+#EXTINF:0,Contivision (720p)
+#EXTVLCOPT:network-caching=1000
+https://unlimited6-cl.dps.live/cm/cm.smil/playlist.m3u8
+#EXTINF:0,Córdoba TV [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cloudvideo.servers10.com:8081/8020/index.m3u8
+#EXTINF:0,Corfu Channel (720p)
+#EXTVLCOPT:network-caching=1000
+https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8
+#EXTINF:0,Cronica TV (1280p)
+#EXTVLCOPT:network-caching=1000
+http://201.217.246.42:44310/Live/3fcb6e26785fd8d415571b26dc3cf5d3/CronicaTv.playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://88.212.15.19/live/test_ct24_hevc/playlist.m3u8
+#EXTINF:0,CTS News (#EXTVLCOPT:network-caching=1000
+http://seb.sason.top/sc/hsxw_fhd.m3u8
+#EXTINF:0,CTV3 (720p)
+#EXTVLCOPT:network-caching=1000
+https://streamer2.nexgen.bz/03-CTVOW/index.m3u8
+#EXTINF:0,CTVN AKD Plus (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.legitpro.co.in/ctvnakdplus/index.m3u8
+#EXTINF:0,Current Time TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://liveovh010.cda.pl/zkr7GNESGht4_0Wk12c78A/17538736/2782059/enc015/currenttimehdraw/currenttimehdraw.m3u8
+#EXTINF:0,CVR English (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-2.pishow.tv/live/425/master.m3u8
+#EXTINF:0,CVR News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/CVRNEWS/index.m3u8
+#EXTINF:0,Dabanga TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://hls.dabangasudan.org/hls/stream.m3u8
+#EXTINF:0,DBC News (480p)
+#EXTVLCOPT:network-caching=1000
+http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
+#EXTINF:0,DD Mizoram (504p)
+#EXTVLCOPT:network-caching=1000
+https://d2lk5u59tns74c.cloudfront.net/out/v1/eea48c6b61074052a2fa8532ff795ff1/index.m3u8
+#EXTINF:0,DD News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/DDNEWS/index.m3u8
+#EXTINF:0,DD News HD (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
+#EXTINF:0,De Ultimo Minuto TV
+#EXTVLCOPT:network-caching=1000
+https://soportedvb.click:3620/live/deultimominutomedialive.m3u8
+#EXTINF:0,Deha TV (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://live.artidijitalmedya.com/artidijital_dehatv/dehatv/playlist.m3u8
+#EXTINF:0,Desh TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://bozztv.com/rongo/rongo-DeshTV/index.m3u8
+#EXTINF:0,DHA (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
+#EXTINF:0,Di TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/playlist.m3u8
+#EXTINF:0,Didgah TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://media.streambrothers.com:1936/8276/8276/playlist.m3u8
+#EXTINF:0,Digi 24 (720p)
+#EXTVLCOPT:network-caching=1000
+https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
+#EXTINF:0,Dijlah TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ghaasiflu.online/Dijlah/index.m3u8
+#EXTINF:0,D#EXTVLCOPT:network-caching=1000
+https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/playlist.m3u8
+#EXTINF:0,Donechchyna TV (720p)
+#EXTVLCOPT:http-user-agent=curl/8.16.0
+#EXTVLCOPT:network-caching=1000
+https://lowa8026-cmyk.github.io/Ukraine/DonechchynaTV.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8
+#EXTINF:0,Dotto TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.dottotv.ro/index.m3u8
+#EXTINF:0,Dunya News (INT Feed) (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#EXTINF:0,Dunya News (UK Feed) (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
+#EXTINF:0,DVB TV (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://live-stream.dvb.no/hls/stream_src/index.m3u8
+#EXTINF:0,DW Arabic (1080p)
+#EXTVLCOPT:network-caching=1000
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
+#EXTINF:0,DW English (1080p)
+#EXTVLCOPT:network-caching=1000
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:0,DW Espanol (1080p)
+#EXTVLCOPT:network-caching=1000
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:0,DW Russian (1080p)
+#EXTVLCOPT:network-caching=1000
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:0,DY 365 (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/DY365/index.m3u8
+#EXTINF:0,E! Latin America (720p)
+#EXTVLCOPT:network-caching=1000
+http://201.217.246.42:44310/Live/3fcb6e26785fd8d415571b26dc3cf5d3/local-14_720.m3u8
+#EXTINF:0,EAC News TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://live-evg17.tv360.metfone.com.kh/LiveApp/streams/eacnews.m3u8
+#EXTINF:0, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="News" - Eagle News HD (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://cdn4.skygo.mn/live/disk1/Eagle/DASH-FTA/Eagle.mpd
+#EXTINF:0,EBC Financial News (#EXTVLCOPT:network-caching=1000
+http://seb.sason.top/sc/dscjxw_fhd.m3u8
+#EXTINF:0,EBC News (#EXTVLCOPT:network-caching=1000
+http://seb.sason.top/sc/dsxw_fhd.m3u8
+#EXTINF:0,Ecotel TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
+#EXTINF:0,Egnatia TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8
+#EXTINF:0,Ekushey TV (480p)
+#EXTVLCOPT:network-caching=1000
+https://ekusheyserver.com/etvlivesn.m3u8
+#EXTINF:0,El Nuevo Diario TV (480p)
+#EXTVLCOPT:http-referrer=https://nuevodiario01.streamprolive.com/i/cp/hls/player.html
+#EXTVLCOPT:network-caching=1000
+https://nuevodiario01.streamprolive.com/hls/live.m3u8
+#EXTINF:0,Entertainment Tonight (1080p)
+#EXTVLCOPT:network-caching=1000
+https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
+#EXTINF:0,ERT News HD (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
+#EXTINF:0,Espace TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
+#EXTINF:0,Espreso TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
+#EXTINF:0,Estrella News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://estrella-news-oando.amagi.tv/playlist.m3u8
+#EXTINF:0,Etna Espresso Channel (720p)
+#EXTVLCOPT:network-caching=1000
+https://5db313b643fd8.streamlock.net/Etnachannelponte/Etnachannelponte/playlist.m3u8
+#EXTINF:0, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="News" - ETV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://cdn4.skygo.mn/live/disk1/ETV/DASH-FTA/ETV.mpd
+#EXTINF:0,ETV Andhra Pradesh (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d1g35elx8qnif3.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_AP_H264_cloud_in/index.m3u8
+#EXTINF:0,èTv Marche (720p)
+#EXTVLCOPT:network-caching=1000
+https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8
+#EXTINF:0,ETV News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
+#EXTINF:0,èTv Rete 7 (720p)
+#EXTVLCOPT:network-caching=1000
+https://live.ipstream.it/etv/etv.stream/playlist.m3u8
+#EXTINF:0,ETV Telangana (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d37d7pfp7vjqhh.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_TS_H264_cloud_in/index.m3u8
+#EXTINF:0,ETVN (720p)
+#EXTVLCOPT:network-caching=1000
+https://origin2.afxp.telemedia.co.za/abr_kapang/enterepreneur/playlist.m3u8
+#EXTINF:0,Euronews (720p)
+#EXTVLCOPT:network-caching=1000
+https://7060743b4b224241b86325460b14d152.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6769/bitok/eyJzdGlkIjoiMTE3OTllNGEtYmU1OC00ZjQyLTkxOTYtY2VlYWQzZGU2MDJjIiwibWt0IjoicGwiLCJjaCI6Njc2OSwicHRmIjo1fQ==/26235/euronews-pl.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Euronews (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/euronews/euronews-en.m3u8?ads.vf=OUBOiYANcV0
+#EXTINF:0,Euronews (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8
+#EXTINF:0,Euronews Albania (720p)
+#EXTVLCOPT:network-caching=1000
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/2dw-zuf-1c9-pxu/index.m3u8
+#EXTINF:0,Euronews English HD
+#EXTVLCOPT:network-caching=1000
+https://dash4.antik.sk/live/test_euronews/playlist.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Euronews Español (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/euronews-spa/euronews-es.m3u8?ads.vf=j3Z4oxuHXXK
+#EXTINF:0,Euronews French (720p)
+#EXTVLCOPT:network-caching=1000
+https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
+#EXTINF:0,Euronews French HD (720p) [Geo-Blocked]
+#EXTVLCOPT:network-caching=1000
+https://viamotionhsi.netplus.ch/live/eds/euronews/browser-HLS8/euronews.m3u8
+#EXTINF:0,Euronews Georgia
+#EXTVLCOPT:network-caching=1000
+http://dvrfl05.bozztv.com/gin-euronewsgeorgia/index.m3u8
+#EXTINF:0,Euronews Italian (720p)
+#EXTVLCOPT:network-caching=1000
+https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8
+#EXTINF:0,Euronews Portuguese (720p)
+#EXTVLCOPT:network-caching=1000
+https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
+#EXTINF:0,Euronews Romania
+#EXTVLCOPT:network-caching=1000
+https://ythls.armelin.one/channel/UCbATDExtWstHnwWELZnXNZA.m3u8
+#EXTINF:0,Euronews Russian (576p)
+#EXTVLCOPT:network-caching=1000
+http://tmptv.sunduk.tv/CH31/index.m3u8
+#EXTINF:0,Exitosa TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://luna-4-video.mediaserver.digital/exitosatv_233b-4b49-a726-5a451262/index.m3u8
+#EXTINF:0,Expressen TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
+#EXTINF:0,Extra ProNews (576p)
+#EXTVLCOPT:network-caching=1000
+http://62.1.176.18:8888/extra/index.m3u8
+#EXTINF:0,February Channel (1080p)
+#EXTVLCOPT:network-caching=1000
+https://b01c02nl.mediatriple.net/videoonlylive/mtfknklgwrlive/broadcast_5dc818c793576.smil/playlist.m3u8
+#EXTINF:0,Finans Turk TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://yayin30.haber100.com/live/finansturk/playlist.m3u8
+#EXTINF:0,First Channel News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amtvusdvr.tulix.tv/am3abr/index.m3u8
+#EXTINF:0,First India News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt03.tangotv.in/1STINDIANEWS/index.m3u8
+#EXTINF:0,FORMedia TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://mercury.32bit.gr:19360/formediatv/720p.m3u8
+#EXTINF:0,Formula (1080p)
+#EXTVLCOPT:network-caching=1000
+https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
+#EXTINF:0,Foro TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://channel02-notusa.akamaized.net/hls/live/2023914/event01/index.m3u8
+#EXTINF:0,Fox News Channel (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tvpass.org/live/FoxNewsChannel/hd
+#EXTINF:0,Fox News Radio (720p)
+#EXTVLCOPT:network-caching=1000
+https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
+#EXTINF:0,France 24 Arabic (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
+#EXTINF:0,France 24 English (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:0,France 24 Español (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:0,France 24 French (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:0,Franceinfo (720p) [Geo-Blocked]
+#EXTVLCOPT:network-caching=1000
+https://viamotionhsi.netplus.ch/live/eds/franceinfo/browser-HLS8/franceinfo.m3u8
+#EXTINF:0,Free Speech TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://edge.fstv-live-linear-channel.top.comcast.net/Content/HLS_HLSv3/Live/channel(b168a609-19c1-2203-ae1d-6b9726f05e67)/index.m3u8
+#EXTINF:0,Freedom (FREE#EXTVLCOPT:network-caching=1000
+https://freedom.cdn-01.cosmonova.net.ua/mobile-app/main/freedom/master.m3u8
+#EXTINF:0,Fresh News
+#EXTVLCOPT:network-caching=1000
+http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8
+#EXTINF:0,FTV Taiwan (#EXTVLCOPT:network-caching=1000
+http://seb.sason.top/ptv/ftv.php?id=tw
+#EXTINF:0,GB News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv/playlist/amg01076-lightningintern-gbnewsau-samsungau/playlist.m3u8
+#EXTINF:0,Geb Tv (KBPX LD5) (1080p)
+#EXTVLCOPT:network-caching=1000
+https://edge1.lifestreamcdn.com/live/geb/playlist.m3u8
+#EXTINF:0,Geo News (576p)
+#EXTVLCOPT:network-caching=1000
+http://116.90.120.151:8000/play/a020/index.m3u8
+#EXTINF:0,Geo Tez (576i)
+#EXTVLCOPT:network-caching=1000
+https://jk3lz82elw79-hls-live.5centscdn.com/newgeonews/07811dc6c422334ce36a09ff5cd6fe71.sdp/playlist.m3u8
+#EXTINF:0,Géopolis TV (240p)
+#EXTVLCOPT:network-caching=1000
+https://tnt-television.com/Geopolis_tv/index.m3u8
+#EXTINF:0,Giornale Radio TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
+#EXTINF:0,GIT (720p)
+#EXTVLCOPT:network-caching=1000
+https://stream.uagit.tv/gittv.m3u8
+#EXTINF:0,Global Punjab (1080p)
+#EXTVLCOPT:network-caching=1000
+https://server.livelegitpro.in/globalpunjab/globalpunjab/index.m3u8
+#EXTINF:0,Goa365 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ktismaservers.in:3086/live/goa365live.m3u8
+#EXTINF:0,Good News Today (720p)
+#EXTVLCOPT:network-caching=1000
+https://aajtaklive.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3196cced-ce29-4219-9809-f07ccdaa02b9/vglive-sk-848805/master.m3u8
+#EXTINF:0,GS TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt05.tangotv.in/GSTV/index.m3u8
+#EXTINF:0,GTC News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/921cca59-daee-4f89-8c38-7ffe8de44f4c/index.m3u8
+#EXTINF:0,GTV (1080p)
+#EXTVLCOPT:network-caching=1000
+http://pro.reott8k.xyz/play/live.php?mac=00:1A:79:7B:BB:36&stream=1548700&extension=m3u8
+#EXTINF:0,Guarantee News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://guaranteenews.in:8443/live/gnews/index.m3u8
+#EXTINF:0,Guardian Talk Radio (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-edge1.streamcomedia.com/abr_tngr969fm/abr-tngr969fm_streams/playlist.m3u8
+#EXTINF:0,Gugbang TV (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
+#EXTINF:0,Gujarat First (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.legitpro.co.in/gujaratfirst/index.m3u8
+#EXTINF:0,Gulistan News (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live.gulistannews.in/hls/gul.m3u8
+#EXTINF:0,Guneydogu TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
+#EXTINF:0,Haber61 TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
+#EXTINF:0,Haber Global (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
+#EXTINF:0,Habertürk TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ciner-live.daioncdn.net/haberturktv/haberturktv.m3u8
+#EXTINF:0,Haiti News Channel (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://haititivi.com/website/haitinews/index.m3u8
+#EXTINF:0,Halab Today TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8
+#EXTINF:0,Halk TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+#EXTINF:0,Hamdard TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://tv.hamdardtv.com/hamdard/index.m3u8
+#EXTINF:0,Har Khabar (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt01.tangotv.in/HARKHABAR/index.m3u8
+#EXTINF:0,Harbin Comprehensive News Channel
+#EXTVLCOPT:network-caching=1000
+https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+#EXTINF:0,HCH
+#EXTVLCOPT:network-caching=1000
+https://dvrfl03.bozztv.com/hondu-hchtv/index.m3u8
+#EXTINF:0,Hermanas Mirabal TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://fox.hostlagarto.com:8081/hmtv/index.m3u8
+#EXTINF:0,High News (480p)
+#EXTVLCOPT:network-caching=1000
+https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
+#EXTINF:0,Hindi Khabar (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-2.pishow.tv/live/1041/master.m3u8
+#EXTINF:0,Hir TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://video11.videa.hu/static/live/8.2966061.2530409.1.5.590.590/index.m3u8
+#EXTINF:0,Hispan TV
+#EXTVLCOPT:network-caching=1000
+https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8
+#EXTINF:0,HLN Live (720p)
+#EXTVLCOPT:network-caching=1000
+https://dpg-eventstreams.akamaized.net/hlnlivesrt-xmr/streamx/hlnlivesrt_720p.m3u8
+#EXTINF:0,HMTV (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-1.pishow.tv/live/280/master.m3u8
+#EXTINF:0,HNN 24x7 (576p)
+#EXTVLCOPT:network-caching=1000
+https://ott.livelegitpro.in:9899/hnnnews/hnnnews/tracks-v1/index.fmp4.m3u8
+#EXTINF:0,HollyWire (720p)
+#EXTVLCOPT:network-caching=1000
+https://bozztv.com/hwotta/playlist/playlist.m3u8
+#EXTINF:0,Hornbill TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-2.pishow.tv/live/1463/master.m3u8
+#EXTINF:0,HRT 4 HD (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd
+#EXTINF:0,HTV9 HD (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://live.fptplay53.net/epzhd1/htv9hd_vhls.smil/chunklist.m3u8
+#EXTINF:0,Hum News (1080p)
+#EXTVLCOPT:network-caching=1000
+http://116.90.120.151:8000/play/a024/index.m3u8
+#EXTINF:0,Huma Betang TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://v3.siar.us/humabetangtv/live/playlist.m3u8
+#EXTINF:0,Humraaz TV [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cdn61.liveonlineservices.com/hls/humraaz.m3u8
+#EXTINF:0,I24 News English (720p)
+#EXTVLCOPT:network-caching=1000
+https://bcovlive-a.akamaihd.net/ecf224f43f3b43e69471a7b626481af0/eu-central-1/5377161796001/playlist.m3u8
+#EXTINF:0,i24NEWS English USA (1080p)
+#EXTVLCOPT:network-caching=1000
+https://fastly.live.brightcove.com/6386790908112/eu-central-1/5377161796001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZXJmajYzLmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNTM3NzE2MTc5NjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI1Mzc3MTYxNzk2MDAxIl0sImp0aSI6IjYzODY3OTA5MDgxMTIifQ._w5c3EwfnEecDCEpDaKuVz07uuEyUb3vXvQN3svv-oU/chunklist.m3u8
+#EXTINF:0,I24 News French (720p)
+#EXTVLCOPT:network-caching=1000
+https://bcovlive-a.akamaihd.net/41814196d97e433fb401c5e632d985e9/eu-central-1/5377161796001/playlist.m3u8
+#EXTINF:0,I24 News Hebrew (720p)
+#EXTVLCOPT:network-caching=1000
+https://bcovlive-a.akamaihd.net/d89ede8094c741b7924120b27764153c/eu-central-1/5377161796001/playlist.m3u8
+#EXTINF:0,I-UA.tv (1080p)
+#EXTVLCOPT:network-caching=1000
+https://kie2.cdn.i-ua.tv/hlsme/iuatv.m3u8
+#EXTINF:0,IBC 24 (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/220/master.m3u8
+#EXTINF:0,ICI RDI (720p)
+#EXTVLCOPT:network-caching=1000
+https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8
+#EXTINF:0,Ind 24 (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt02.tangotv.in/IND24/index.m3u8
+#EXTINF:0,Independent TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://bozztv.com/rongo/rongo-IndependentTV/index.m3u8
+#EXTINF:0,India Ahead (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt05.tangotv.in/INDIAAHEAD/index.m3u8
+#EXTINF:0,India Daily Live (1080p)
+#EXTVLCOPT:network-caching=1000
+https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
+#EXTINF:0,India News Madhya Pradesh/Chhattisgarh (576p)
+#EXTVLCOPT:network-caching=1000
+https://livetv.newsx.com/itv/itvnetwork7/playlist.m3u8
+#EXTINF:0,India Today (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:0,India TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
+#EXTINF:0,India TV Aap Ki Adalat (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8
+#EXTINF:0,India TV Speed News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8
+#EXTINF:0,India Voice (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/INDIAVOICE/index.m3u8
+#EXTINF:0,Indywood TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
+#EXTINF:0,iNews (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn10jtedge.indihometv.com/atm/DASH/inews/manifest.mpd
+#EXTINF:0,INews (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-1.pishow.tv/live/411/master.m3u8
+#EXTINF:0,iNEWS TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.i-news.tv/hls/stream.m3u8
+#EXTINF:0,Info TV Romania (1080p)
+#EXTVLCOPT:network-caching=1000
+https://euw32.playlist.ttvnw.net/v1/playlist/CtMEHCWSOLVBIjzQRcYCDzxENBPC6QqL19TpF5ZzroQT-yNzbMsnZXDlRrM1BO_2b6B7tSj4UoyGleh1IEErCJvZXm2eKnttsjBlm1UWcu9ScTtqCCA0AQTpiAl701WUV4dCdtucbddiDtMpNARcl1umUiox9zdJ7saZS-007zh-cbMCfmc8wVX53DJqfivrOcg6ftsD8p4-z0lF7zimP_IOuZeLag9CNrrY7vRkQfYIKZcFsQza5myUR5Rat5Mo7BIdvsuOnFbULzL83qRdTOXOBEzKx73HrEXXRatJtHFxITl_m-4LzU44DCGHnrr1DwsSA5exWtvNvvcbdTx0MsmP-mBfLl__P3EVC4monCpTfMJAFwxnFf9AReWkPrvK4NTasVMnoXQ2Whzm4BmM9JwcyJPdWADFXvizZzYu-9beVSvbZxFJ1iIKI-2F-oThl8QfH9s6T6EVEu3-Q27YrZhjwdJoqyHjvL-4vn0RC6REzM4XSkfEmJEu91-9Zw9nVhvWTFxoh2exnuCWGdXhMKjfhpTGH4WquIZBQvscG_0bh7BxYkUu1GGDo5OIP17dNEx6j410QancOzFxe5ORNJ5q0zCQdZ1QAvO3qO00mXjNwhG6S7A30bUzqcH5hhzOxsFQZFgOgoLtDJH5YLggf4McxMRgIIWbRyTkcYonUjjP_CeEgg8jV3hIRE1FZWV6gOlhQoAxPr3rK91hKaM40y_6UYCdgUGsI6s1-wQvI6vGpKrwzTkxdNqFQHddjqKb2r6GBsEqEtGZPSP1T9ZhRH6iPz2u2BoM-X76Wi1YVfDbFLhBIAEqCWV1LXdlc3QtMjD3DA.m3u8
+#EXTINF:0,Informatia TV
+#EXTVLCOPT:network-caching=1000
+https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8
+#EXTINF:0,InfoWars Network (1080p)
+#EXTVLCOPT:network-caching=1000
+https://freespeech.akamaized.net/hls/live/2016712/live1/playlist.m3u8
+#EXTINF:0,INH 24x7 (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt01.tangotv.in/INH24X7/index.m3u8
+#EXTINF:0,IP Noticias (480p)
+#EXTVLCOPT:network-caching=1000
+http://201.217.246.42:44310/Live/3fcb6e26785fd8d415571b26dc3cf5d3/local-21_480.m3u8
+#EXTINF:0,Iran International (720p)
+#EXTVLCOPT:network-caching=1000
+https://dev-live.livetvstream.co.uk/LS-63503-4/index.m3u8
+#EXTINF:0,Iran Press
+#EXTVLCOPT:network-caching=1000
+https://live.presstv.ir/hls/presstv_5_482/index.m3u8
+#EXTINF:0,IraneFarda TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://hls.iranfarda.live/hls/stream.m3u8
+#EXTINF:0,IRINN2 Live Farsi News
+#EXTVLCOPT:network-caching=1000
+https://ncdn.telewebion.ir/irinn2/live/playlist.m3u8
+#EXTINF:0,IRINN Live Farsi News
+#EXTVLCOPT:network-caching=1000
+https://ncdn.telewebion.ir/irinn/live/playlist.m3u8
+#EXTINF:0,IT-3 (720p)
+#EXTVLCOPT:network-caching=1000
+http://cdn10.live-tv.od.ua:8081/it3od/720p/playlist.m3u8
+#EXTINF:0,Jai Maharashtra (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/1465/master.m3u8
+#EXTINF:0,Jakarta Globe News Channel (1080p)
+#EXTVLCOPT:network-caching=1000
+https://jktglobe.secureswiftcontent.com/han/jktglobe/jktglober/srtoutput/manifest.m3u8
+#EXTINF:0,Jamuna TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://bozztv.com/rongo/rongo-JamunaTelevision/index.m3u8
+#EXTINF:0,Janam TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/janamtv_nim_https/140622/janamtv/playlist.m3u8
+#EXTINF:0,Janta TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.jswk.online/IK_RTPM/live/index.m3u8
+#EXTINF:0,JK 24x7 News (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live.gulistannews.in/hls/jk.m3u8
+#EXTINF:0,JKN 18 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://lb1-live-mv.v2h-cdn.com/hls/ffda/jkn18/jkn18.m3u8
+#EXTINF:0,Jovem Pan News (JP News) (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://d6yfbj4xxtrod.cloudfront.net/out/v1/7836eb391ec24452b149f3dc6df15bbd/index.m3u8
+#EXTINF:0,K News India (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt02.tangotv.in/KNEWSINDIA/index.m3u8
+#EXTINF:0,Kairali News (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/1469/master.m3u8
+#EXTINF:0,Kalaignar Seithigal (720p)
+#EXTVLCOPT:network-caching=1000
+https://live-cf-kalaignarnews.dailyhunt.in/master.m3u8
+#EXTINF:0,Kalinga TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://server.thelegitpro.in/kalingatv/kalingatv/index.fmp4.m3u8
+#EXTINF:0,Kannur Vision (1080p)
+#EXTVLCOPT:network-caching=1000
+https://stream.logichost.in/kannurvision/live/playlist.m3u8
+#EXTINF:0,Kapaz TV
+#EXTVLCOPT:network-caching=1000
+http://85.132.78.122:8050/hls/stream/index.m3u8
+#EXTINF:0,Kashish News (720p)
+#EXTVLCOPT:network-caching=1000
+https://server.thelegitpro.in/kashishnews/kashishnews/index.m3u8
+#EXTINF:0,Khabar Fast (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/KHABARFAST/index.m3u8
+#EXTINF:0,Khabrain Abhi Tak (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt05.tangotv.in/KHABRAINABHITAK/index.m3u8
+#EXTINF:0,Kibris Genç TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://sc-kuzeykibrissmarttv.ercdn.net/kibrisgenctv/bant1/playlist.m3u8
+#EXTINF:0,Kin24
+#EXTVLCOPT:network-caching=1000
+http://51.254.199.122:8080/kin24/index.m3u8
+#EXTINF:0,Kohavision
+#EXTVLCOPT:network-caching=1000
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8
+#EXTINF:0,Kohenoor News (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a00r/index.m3u8
+#EXTINF:0,Kolalnas TV
+#EXTVLCOPT:network-caching=1000
+https://htvint.mada.ps/kolalnas/index.m3u8
+#EXTINF:0,Kolkata TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.ottlive.co.in/kolkatatv/index.m3u8
+#EXTINF:0, like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="News" - Kompas TV [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://op-group1-swiftservehd-1.dens.tv/h/h234/index.m3u8
+#EXTINF:0,Korea TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:0,KTN News (360p)
+#EXTVLCOPT:network-caching=1000
+https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8
+#EXTINF:0,KTV 2 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
+#EXTINF:0,KTV News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8
+#EXTINF:0,Kudüs TV (480p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://yayin.kudustv.com/981680400/kudustv/playlist.m3u8
+#EXTINF:0,Kurdistan 24 (720p)
+#EXTVLCOPT:network-caching=1000
+https://d1x82nydcxndze.cloudfront.net/live/index.m3u8
+#EXTINF:0,Kurdsat News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
+#EXTINF:0,Kyiv (1080p)
+#EXTVLCOPT:network-caching=1000
+https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8
+#EXTINF:0,L'altro Corriere TV (720P)
+#EXTVLCOPT:network-caching=1000
+https://stream.cp.ets-sistemi.it:1936/laltrocorriere-tv/laltrocorriere-tv/playlist.m3u8
+#EXTINF:0,LaC News 24 (720p)
+#EXTVLCOPT:network-caching=1000
+https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8
+#EXTINF:0,Lahore News (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8
+#EXTINF:0,Lahore Rang (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a01q/index.m3u8
+#EXTINF:0,LCI HD (720p) [Geo-Blocked]
+#EXTVLCOPT:network-caching=1000
+https://viamotionhsi.netplus.ch/live/eds/lci/browser-HLS8/lci.m3u8
+#EXTINF:0,LCN [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8
+#EXTINF:0,Le Media TV (180p)
+#EXTVLCOPT:network-caching=1000
+https://raw.githubusercontent.com/Sibprod/streams/main/ressources/dm/py/hls/lemedia.m3u8
+#EXTINF:0,Léman Bleu (1080p)
+#EXTVLCOPT:network-caching=1000
+http://livevideo.infomaniak.com/streaming/livecast/naxoo/playlist.m3u8
+#EXTINF:0,Lenca Television Canal 40 (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://lencatelevision.com/hls/stream.m3u8
+#EXTINF:0,Libya Al Ahrar TV (1080p)
+#EXTVLCOPT:http-referrer=https://player.castr.com
+#EXTVLCOPT:network-caching=1000
+https://stream-hls.castr.net/64490fcefe045f1b63012886/live_22d9a1f0c69c11ee9441219c2cc6d61f/index.fmp4.m3u8
+#EXTINF:0,Life TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
+#EXTINF:0,Lingkar TV
+#EXTVLCOPT:network-caching=1000
+https://lingkartv.my.id/hls/lingkartv.m3u8
+#EXTINF:0,Linieros TV (480p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://soportedvb.click:3017/live/linierostvlive.m3u8
+#EXTINF:0,Lira TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://5d79ae45bc63b.streamlock.net/Liratv/Liratv/playlist.m3u8
+#EXTINF:0,LiveNOW from FOX (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://pb-k5p02dtnr2162.akamaized.net/LiveNOW_from_FOX.m3u8
+#EXTINF:0,Living India News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://stream.ottlive.co.in/livingindia/index.m3u8
+#EXTINF:0,LN24 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-ln24.digiteka.com/1911668011/index.m3u8
+#EXTINF:0,LN24SA (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8
+#EXTINF:0,LN247 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://go5lmb6oyawb-hls-live.5centscdn.com/station/3dfd3752af3d7aec5c53992c2da3a316.sdp/playlist.m3u8
+#EXTINF:0,Lokshahi News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://see.lokshahi.live/live/index.m3u8
+#EXTINF:0,Lolwe TV (576p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8
+#EXTINF:0,Love Television (720p)
+#EXTVLCOPT:network-caching=1000
+https://streamer2.nexgen.bz/01-LOVE/index.m3u8
+#EXTINF:0,LRT Radijas (1080p)
+#EXTVLCOPT:network-caching=1000
+https://stream-live.lrt.lt/radijas/master.m3u8
+#EXTINF:0,Lyon Capitale TV (180p)
+#EXTVLCOPT:network-caching=1000
+https://raw.githubusercontent.com/Sibprod/streams/main/ressources/dm/py/hls/lyoncapitale.m3u8
+#EXTINF:0,M1 (576p)
+#EXTVLCOPT:network-caching=1000
+http://146.59.85.40:89/m1sd/index.m3u8
+#EXTINF:0,M95 Televisión Marbella (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://limited2.todostreaming.es/live/m95-livestream.m3u8
+#EXTINF:0,M Nadu TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt01.tangotv.in/MNADU/index.m3u8
+#EXTINF:0,M Sign Media (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+http://rtmp2.logicwebs.in:1935/msign/msignmedia/playlist.m3u8
+#EXTINF:0,M-Net Info
+#EXTVLCOPT:network-caching=1000
+https://live.mnet.mk/hls/mnet-info.m3u8
+#EXTINF:0,Madhimugam TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/1476/master.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Mahaa News (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/mahaa-news/index.m3u8?ads.vf=_1jxa_r1i5G
+#EXTINF:0,Makan 33 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
+#EXTINF:0,Malabar News (720p)
+#EXTVLCOPT:network-caching=1000
+http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
+#EXTINF:0,Malai Murasu TV (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://amg17783-amg17783c1-amgplt0173.playout.now3.amagi.tv/playlist/amg17783-amg17783c1-amgplt0173/playlist.m3u8
+#EXTINF:0,Manorama News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mmtvnews1.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvNewsCampaign1/index.m3u8
+#EXTINF:0,Mantavya News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt02.tangotv.in/MANTAVYA24X7NEWS/index.m3u8
+#EXTINF:0,Mario Pinto TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://eu1.servers10.com:8081/8028/index.m3u8
+#EXTINF:0,Más Noticias Televisión (720p)
+#EXTVLCOPT:network-caching=1000
+https://www.amixtv.com:8081/mntvh/index.m3u8
+#EXTINF:0,Mashriq TV (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a02s/index.m3u8
+#EXTINF:0,Mathrubhumi News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt02.tangotv.in/MATHRUBHUMINEWS/index.m3u8
+#EXTINF:0,Maya TV (480p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://media.streambrothers.com:19360/8356/8356.m3u8
+#EXTINF:0,Medi1TV Afrique (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
+#EXTINF:0,Medi 1 TV Arabic (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
+#EXTINF:0,Medi 1 TV Maghreb (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
+#EXTINF:0,Media One (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/1481/master.m3u8
+#EXTINF:0,Mega TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://www.desde-paraguay.com/mega.m3u8
+#EXTINF:0,Mekameleen TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+#EXTINF:0,Mereja TV (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://rumble.com/live-hls-dvr/4c14o3/playlist.m3u8
+#EXTINF:0,Metro1 News (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a04u/index.m3u8
+#EXTINF:0,Metro TV
+#EXTVLCOPT:network-caching=1000
+https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
+#EXTINF:0,Mh 1 News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/MHONENEWS/index.m3u8
+#EXTINF:0,Mihan TV
+#EXTVLCOPT:network-caching=1000
+https://iptv.mihantv.com/mihantv/playlist.m3u8
+#EXTINF:0,Milenio Televisión (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
+#EXTINF:0,Minformo TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://5db313b643fd8.streamlock.net/MinformoTV/MinformoTV/playlist.m3u8
+#EXTINF:0,Mírame TV (360p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://bit.controlstreams.com:5443/LiveApp/streams/mirametv.m3u8
+#EXTINF:0,Mirror Now (720p)
+#EXTVLCOPT:http-referrer=https://www.timesnownews.com/
+#EXTVLCOPT:network-caching=1000
+https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8
+#EXTINF:0, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="News" - MNC (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://cdn4.skygo.mn/live/disk1/MNCTV/DASH-FTA/MNCTV.mpd
+#EXTINF:0,Monaco Info (1080p)
+#EXTVLCOPT:network-caching=1000
+https://webtv.monacoinfo.com/live/prod/index.m3u8
+#EXTINF:0,Moon TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://player.mslivestream.net/mslive/e10bb900976df9177b9a080314f26f86.sdp/index.m3u8
+#EXTINF:0,MS NOW (720p)
+#EXTVLCOPT:network-caching=1000
+http://41.205.93.154/MSNBC/index.m3u8
+#EXTINF:0,MTV Uutiset (720p)
+#EXTVLCOPT:network-caching=1000
+https://live.streaming.a2d.tv/asset/20025962.isml/.m3u8
+#EXTINF:0,Multivision Federal
+#EXTVLCOPT:network-caching=1000
+https://panel.host-live.com:19360/8250/8250.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Munsif Tv (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/munsif-tv/index.m3u8?ads.vf=bgM_sblbBYC
+#EXTINF:0,Nabaa TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+http://31.14.40.237:1935/live/Nabaa/playlist.m3u8
+#EXTINF:0,Nablus TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://htvint.mada.ps/nabluslive/index.m3u8
+#EXTINF:0,Nachrichten 360 (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/playlist.m3u8
+#EXTINF:0,Naftemporiki TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
+#EXTINF:0,Nagaland TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-6.pishow.tv/live/10014/master.m3u8
+#EXTINF:0,Nanduti (720p)
+#EXTVLCOPT:network-caching=1000
+https://zn1tf.desdeparaguay.net/nandutitv/nandutitv_alta/playlist.m3u8
+#EXTINF:0,Nation TV
+#EXTVLCOPT:network-caching=1000
+https://nationtv-1jdcjo.cdn.byteark.com/fleetstream/nationtvlive/index.m3u8
+#EXTINF:0,National Iranian Congress TV
+#EXTVLCOPT:network-caching=1000
+https://tv.iraniancongress.com/stream/tv.m3u8
+#EXTINF:0,NBC 2
+#EXTVLCOPT:network-caching=1000
+https://hls2.nbcplus.na/hls/high_nbc2.m3u8
+#EXTINF:0,NBC 8 Lancaster PA (WGAL) (720p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/5d314174-0110-42af-8811-feaae073ea1e/playlist.m3u8
+#EXTINF:0,NBC 12 Winston-Salem NC (WXII) (720p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/54b357b4-bf4b-4356-97b4-b1acb6ab62f7/playlist.m3u8
+#EXTINF:0,NBC News NOW (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
+#EXTINF:0,NCTV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://pantera1-100gb-cl-movistar.dps.live/nctv/nctv.smil/playlist.m3u8
+#EXTINF:0,NDTV 24X7 (480p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+#EXTINF:0,NDTV India (720p)
+#EXTVLCOPT:network-caching=1000
+http://103.213.31.109:90/StarUtsavMovies/playlist.m3u8
+#EXTINF:0,NDTV Madhya Pradesh Chhattisgarh (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
+#EXTINF:0,NDTV Marathi (1080p)
+#EXTVLCOPT:http-referrer=https://marathi.ndtv.com/
+#EXTVLCOPT:network-caching=1000
+https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8
+#EXTINF:0,NDTV Rajasthan (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8
+#EXTINF:0,NE News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt05.tangotv.in/NENEWS/index.m3u8
+#EXTINF:0,Neo News (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a01p/index.m3u8
+#EXTINF:0,News 1st (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/268/master.m3u8
+#EXTINF:0,News 7 Tamil (576p)
+#EXTVLCOPT:network-caching=1000
+https://segment.yuppcdn.net/240122/news7/playlist.m3u8
+#EXTINF:0,News9Live (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg01106-amg01106c3-amgplt0844.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01106-amg01106c3-amgplt0844/playlist.m3u8
+#EXTINF:0,News12+ Connecticut (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8
+#EXTINF:0,News12+ Hudson Valley (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8
+#EXTINF:0,News12+ Long Island (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_LI_A1/index_new.m3u8
+#EXTINF:0,News12+ New Jersey (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8
+#EXTINF:0,News12+ New York (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8
+#EXTINF:0,News12 Bronx [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https
+#EXTINF:0,News12 Brooklyn [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https
+#EXTINF:0,News12 Conneticut [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https
+#EXTINF:0,News12 Hudson Valley [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https
+#EXTINF:0,News12 Long Island (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https
+#EXTINF:0,News12 New Jersey [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https
+#EXTINF:0,News 12 New York (1080p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/97fbb992-c212-4164-8406-abb6f731e517/playlist.m3u8
+#EXTINF:0,News12 Westchester [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https
+#EXTINF:0,News18 Assam North-East (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Bangla (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Bihar Jharkhand (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Delhi NCR JK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_JKLH_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Gujarati (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Gujarati_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 India (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
+#EXTINF:0, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0" group-title="News" - News18 Kannada (1080p)
+#EXTVLCOPT:http-referrer=https://kannada.news18.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Kerala (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Madhya Pradesh/Chhattisgarh (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Marathi (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Odia (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Odia_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Punjab/Haryana/Himachal (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Rajasthan (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Rajasthan_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Tamil Nadu (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Urdu (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_Urdu_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News18 Uttar Pradesh Uttarakhand (1080p)
+#EXTVLCOPT:network-caching=1000
+https://n18syndication.akamaized.net/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/master.m3u8
+#EXTINF:0,News 24 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://bozztv.com/rongo/rongo-News24HD/index.m3u8
+#EXTINF:0,News 24 (720p)
+#EXTVLCOPT:network-caching=1000
+https://vidcdn.vidgyor.com/news24-origin/liveabr/playlist.m3u8
+#EXTINF:0,News 24 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://maxotts.maxdigitaltv.com/x-media/C9/master.m3u8
+#EXTINF:0,News 24 Albania (392p)
+#EXTVLCOPT:network-caching=1000
+http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8
+#EXTINF:0,News 24 MP & Chhattisgarh (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/NEWS24MPCG/index.m3u8
+#EXTINF:0,News Central
+#EXTVLCOPT:network-caching=1000
+https://wf.newscentral.ng:8443/hls/stream.m3u8
+#EXTINF:0,News Daily 24 (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-6.pishow.tv/live/10009/master.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - News India 24X7 (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/news-india-24x7/index.m3u8?ads.vf=4diMqEgh9hm
+#EXTINF:0,News J (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/1279/master.m3u8
+#EXTINF:0,News Live (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-6.pishow.tv/live/10011/master.m3u8
+#EXTINF:0,News Malayalam 24x7 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d18a8tqmogafg2.cloudfront.net/newsmalayalam/index.m3u8
+#EXTINF:0,News Nation (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
+#EXTINF:0,News One (720p)
+#EXTVLCOPT:network-caching=1000
+https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8
+#EXTINF:0,News Tamil 24x7 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d18a8tqmogafg2.cloudfront.net/newstamil/index.m3u8
+#EXTINF:0,Newsmax 2 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Newsmax TV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/newsmax-tv/index.m3u8?ads.vf=Td2nCUXB4ha
+#EXTINF:0,NewsNet (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1311088/playlist.m3u8
+#EXTINF:0,NewsTime Bangla (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-2.pishow.tv/live/1494/master.m3u8
+#EXTINF:0,NewsWorld (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
+#EXTINF:0,Newsy (1080p)
+#EXTVLCOPT:network-caching=1000
+https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
+#EXTINF:0,NH Niews (1080p)
+#EXTVLCOPT:network-caching=1000
+https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
+#EXTINF:0,NHK World-Japan (1080p)
+#EXTVLCOPT:network-caching=1000
+https://livehub-voidnet.onrender.com/cluster/streamcore/jp/NHK_StreamOrchestrator.m3u8
+#EXTINF:0,NHK World-Japan HD (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://nhk.lls.pbs.org/index.m3u8
+#EXTINF:0,NK TV 24x7 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://nktv.smartstream.video/smartstream-us/nktvplus/nktvplus/chunks.m3u8
+#EXTINF:0,NK TV Bangla (1080p)
+#EXTVLCOPT:network-caching=1000
+https://nktv.smartstream.video/smartstream-us/nkbangla/nkbangla/playlist.m3u8
+#EXTINF:0,Nopola News (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8
+#EXTINF:0,Norte Informativo TV (240p)
+#EXTVLCOPT:network-caching=1000
+https://videohd.live:19360/8076/8076.m3u8
+#EXTINF:0, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0" group-title="News" - Northeast Live (720p)
+#EXTVLCOPT:http-referrer=https://server.thelegitpro.in/northeastlive/northeastlive/embed.html
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8
+#EXTINF:0,Noticias 16 (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://edge.essastream.com/noticias16/playlist.m3u8
+#EXTINF:0,Noticiero 90 Minutos (1080p)
+#EXTVLCOPT:network-caching=1000
+https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8
+#EXTINF:0,NotiUno TV (854p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://59a564764e2b6.streamlock.net/notiunotv/notiunotv/playlist.m3u8
+#EXTINF:0,NPY (1080p)
+#EXTVLCOPT:http-referrer=https://www.npy.com.py/
+#EXTVLCOPT:network-caching=1000
+https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion
+#EXTINF:0,NRT TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
+#EXTINF:0,NTD TV English (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg17596-ntdtv-amg17596c1-rakuten-gb-6741.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-rakutengb/playlist.m3u8
+#EXTINF:0,NTD TV English UK (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ntd02.akamaized.net/NTD-UK/index.m3u8
+#EXTINF:0,NTV Telugu (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8
+#EXTINF:0,NW Info 2 EN (576p)
+#EXTVLCOPT:network-caching=1000
+https://hls.newworldtv.com/nw-info-2/video/live.m3u8
+#EXTINF:0,NW Info FR (576p)
+#EXTVLCOPT:network-caching=1000
+https://hls.newworldtv.com/nw-info/video/live.m3u8
+#EXTINF:0,O'zbekiston 24 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8
+#EXTINF:0,OAN (1080p)
+#EXTVLCOPT:network-caching=1000
+https://oneamericanews-roku-us.amagi.tv/playlist.m3u8
+#EXTINF:0,OAN Encore (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://a-cdn.herringnetwork.com/affiliate/oane/playlist.m3u8
+#EXTINF:0,OANPlus (1080p)
+#EXTVLCOPT:network-caching=1000
+https://oan-plus-tcl.amagi.tv/playlist.m3u8
+#EXTINF:0,Obieqtivi TV
+#EXTVLCOPT:network-caching=1000
+https://live20.bozztv.com/dvrfl05/gin-obieqtivitv/index.m3u8
+#EXTINF:0,Obozrevatel TV (1080p)
+#EXTVLCOPT:http-user-agent=curl/8.16.0
+#EXTVLCOPT:network-caching=1000
+https://ext.cdn.nashnet.tv/228.0.0.148/index.m3u8
+#EXTINF:0,Observator News (720p)
+#EXTVLCOPT:network-caching=1000
+https://live1ag.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
+#EXTINF:0,Olay Türk TV Kayseri (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
+#EXTINF:0,Oman Mubashir (1080p)
+#EXTVLCOPT:network-caching=1000
+https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
+#EXTINF:0,ON Medya Haber (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+http://live.arkumedia.com:1935/marmaratv/marmaratv/playlist.m3u8
+#EXTINF:0,ON News HD (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a046/index.m3u8
+#EXTINF:0,Onda 15 TV (224p)
+#EXTVLCOPT:network-caching=1000
+https://cloudvideo.servers10.com:8081/8034/index.m3u8
+#EXTINF:0,Onda Valencia (720p)
+#EXTVLCOPT:network-caching=1000
+https://cloudvideo.servers10.com:8081/8116/index.m3u8
+#EXTINF:0,Onkar Only Truth TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://5dd3981940faa.streamlock.net/onkarentertainment/onkarentertainment/playlist.m3u8
+#EXTINF:0,Online TV Nusantara (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8
+#EXTINF:0,Ora News (720p)
+#EXTVLCOPT:network-caching=1000
+https://live1.mediadesk.al/oranews.m3u8
+#EXTINF:0,OTV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://stream.agatin.hr:3559/live/otvlive.m3u8
+#EXTINF:0,Palestine Al Yawm (720p)
+#EXTVLCOPT:network-caching=1000
+https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
+#EXTINF:0,Palestine Today (480p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://live.paltodaytv.com/paltv/live/playlist.m3u8
+#EXTINF:0,Palitra News (480p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live.palitranews.ge/hls/palitratv/index.m3u8
+#EXTINF:0,Payam TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8
+#EXTINF:0,Payvand TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://tgn.bozztv.com/cus01/ucur1/Payvand/index.m3u8
+#EXTINF:0,Pershiy XTV Media (576p)
+#EXTVLCOPT:network-caching=1000
+https://hls.xtvmedia.pp.ua:8443/hls/trk1tv.m3u8
+#EXTINF:0,PGTV (720p)
+#EXTVLCOPT:network-caching=1000
+https://streamer2.nexgen.bz/16-PGTV/index.m3u8
+#EXTINF:0,Plena TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
+#EXTINF:0,Plus TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://vcp4.myplaytv.com:1936/plustv/plustv/playlist.m3u8
+#EXTINF:0,Polimer News (720p)
+#EXTVLCOPT:network-caching=1000
+https://live-cf-polimernews.dailyhunt.in/master.m3u8
+#EXTINF:0,Polsat News (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://cdn-s-playnow-live.pluscdn.pl/lv/1517830/349/dash/81ec4c32/live.mpd
+#EXTINF:0,Polsat News 2 (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://cdn-s-lb2.pluscdn.pl/lv/1533809/392/dash/3de17d4a/live.mpd
+#EXTINF:0,Polsat News Polityka (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://lb2-e3-20.pluscdn.pl/lv/1511888/322/dash/52a9b70b/live.mpd
+#EXTINF:0, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0" group-title="News" - Power TV (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://powertvkannada.com/hls/stream.m3u8
+#EXTINF:0,Prag News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt05.tangotv.in/PRAGNEWS/index.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Prameya News7 (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/prameya-news7/index.m3u8?ads.vf=OOr8NB75jnK
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Pratham Khabar 24x7 (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/pratham-khabar-24x7/index.m3u8?ads.vf=BVw-POiR-D8
+#EXTINF:0,Pratidin Time (576p)
+#EXTVLCOPT:network-caching=1000
+https://server.thelegitpro.in/pratidintime/pratidintime/index.fmp4.m3u8
+#EXTINF:0,Prensa Latina TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://eu1.servers10.com:8081/8192/index.m3u8
+#EXTINF:0,Press TV (720p)
+#EXTVLCOPT:http-referrer=https://odysee.com/
+#EXTVLCOPT:network-caching=1000
+https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8
+#EXTINF:0,Press TV French (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
+#EXTINF:0,Prime9 News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8
+#EXTINF:0,Prime News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt02.tangotv.in/PRIMENEWS/index.m3u8
+#EXTINF:0,PRO TV Chisinau (480p)
+#EXTVLCOPT:network-caching=1000
+https://stream.protv.md/live/sursa-1/index.m3u8
+#EXTINF:0,Pro TV News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist.m3u8?offsetSeconds=0&url=0
+#EXTINF:0,Probashi TV News (1080p)
+#EXTVLCOPT:network-caching=1000
+http://158.69.24.53:8080/probashi_tv/index.m3u8
+#EXTINF:0,Profit News (404p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://stream1.profit.ro:1945/profit/livestream/playlist.m3u8
+#EXTINF:0,Prudent Media (1080p)
+#EXTVLCOPT:network-caching=1000
+https://prudentmcdn.rixcast.com/prudentm.m3u8
+#EXTINF:0,PSM News
+#EXTVLCOPT:network-caching=1000
+https://customer-ujex1meek7koqd9x.cloudflarestream.com/21262545317dadfa20dab4f9bd37c7c2/manifest/video.m3u8
+#EXTINF:0,PSN (288p)
+#EXTVLCOPT:network-caching=1000
+https://srspsn.live/live/livestream.m3u8
+#EXTINF:0,PSN Canal 45.2 (288p)
+#EXTVLCOPT:network-caching=1000
+https://srspsn2.live/live/livestream.m3u8
+#EXTINF:0,PTC News (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-4.pishow.tv/live/1502/master.m3u8
+#EXTINF:0,PTV (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8
+#EXTINF:0,PTV News (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a017/index.m3u8
+#EXTINF:0,Public News (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a04g/index.m3u8
+#EXTINF:0,Public TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/439/master.m3u8
+#EXTINF:0,Publika TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://livebeta.publika.press/LIVE/P/6810.m3u8
+#EXTINF:0,Puranoticia TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://pnt.janusmedia.tv/hls/pnt.m3u8
+#EXTINF:0,Puthiya Thalaimurai (576p)
+#EXTVLCOPT:network-caching=1000
+https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
+#EXTINF:0,QTV-1
+#EXTVLCOPT:network-caching=1000
+http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8
+#EXTINF:0,Radio Ancón (720p)
+#EXTVLCOPT:network-caching=1000
+https://www.streaming507.net:19360/anconvideo/anconvideo.m3u8
+#EXTINF:0,Radio Capital TiVu (720p)
+#EXTVLCOPT:network-caching=1000
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
+#EXTINF:0,Radio Isla TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://59a564764e2b6.streamlock.net/palestra/palestra/playlist.m3u8
+#EXTINF:0,Radio Roma News
+#EXTVLCOPT:network-caching=1000
+https://raw.githubusercontent.com/Sibprod/streams/main/ressources/dm/py/hls/radioromanews.m3u8
+#EXTINF:0,Rai News 24 (720p)
+#EXTVLCOPT:network-caching=1000
+https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8
+#EXTINF:0,Rai News 24 HD (720p) [Geo-Blocked]
+#EXTVLCOPT:network-caching=1000
+https://viamotionhsi.netplus.ch/live/eds/rainews/browser-dash/rainews.mpd
+#EXTINF:0,Raj News (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/767.m3u8
+#EXTINF:0,Raj News Kannada (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt03.tangotv.in/RAJNEWSKANDA/index.m3u8
+#EXTINF:0,Raj News Malayalam (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/RAJNEWSMALAYALAM/index.m3u8
+#EXTINF:0,Raj News Telugu (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/RAJNEWSTELUGU/index.m3u8
+#EXTINF:0,Raj Pariwar (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/533.m3u8
+#EXTINF:0,RCV TV (712p)
+#EXTVLCOPT:network-caching=1000
+https://59d39900ebfb8.streamlock.net/rcv/rcv/playlist.m3u8
+#EXTINF:0,RDN (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://edge.essastream.com/rdntv/tracks-v1a1/mono.m3u8
+#EXTINF:0,RDX Goa (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
+#EXTINF:0,Real News Kerala (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8
+#EXTINF:0,Record News (720p)
+#EXTVLCOPT:network-caching=1000
+https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+#EXTINF:0,Red de Comunicación Regional (RCR) (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://5c3fb01839654.streamlock.net:1963/iptvrcrperu/livercrperutv/playlist.m3u8
+#EXTINF:0,Red TV Lebanon (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
+#EXTINF:0,Red+ (1080p)
+#EXTVLCOPT:network-caching=1000
+https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
+#EXTINF:0,Redseat The First (720p)
+#EXTVLCOPT:network-caching=1000
+https://a-cdn.klowdtv.com/live2/thefirst_720p/playlist.m3u8
+#EXTINF:0,Relevant TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://6180c994cb835402.mediapackage.eu-west-1.amazonaws.com/out/v1/f1339272dd24416ca60b00e69075d783/index.m3u8
+#EXTINF:0,Report TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://deb10stream.duckdns.org/hls/stream.m3u8
+#EXTINF:0,Reporter TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://segment.yuppcdn.net/050522/reporter/playlist.m3u8
+#EXTINF:0,Republic Bangla (1080p)
+#EXTVLCOPT:network-caching=1000
+https://vg-republictvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-456368/main.m3u8
+#EXTINF:0,Republic Bharat (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://vg-republictvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-275673/main.m3u8
+#EXTINF:0,Republic Kannada (1080p)
+#EXTVLCOPT:network-caching=1000
+https://vg-republictvlive.akamaized.net/ptnr-republicweb/title-Republic_TV_Kannada/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1acd1ce1-c6a7-4ae4-afa1-133ffb111ebb/main.m3u8
+#EXTINF:0,Republic TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
+#EXTINF:0,Reuters (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
+#EXTINF:0,Rlive TV (406p)
+#EXTVLCOPT:network-caching=1000
+https://realitatealive.md/tv/rlive.m3u8
+#EXTINF:0,RNN (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8
+#EXTINF:0,Rozana Spokesman (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live1.ottlive.co.in/spokesman/spokesman/index.m3u8
+#EXTINF:0,Roze News (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a01k/index.m3u8
+#EXTINF:0,RPP TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-ssai.smartbit.co/rpp/index.m3u8
+#EXTINF:0,RSelvaTV (720p)
+#EXTVLCOPT:network-caching=1000
+https://live.obslivestream.com/selvatv/index.m3u8
+#EXTINF:0,RT Arabic (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
+#EXTINF:0,RT DE (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8
+#EXTINF:0,RT en Español (1080p)
+#EXTVLCOPT:http-referrer=https://odysee.com/
+#EXTVLCOPT:network-caching=1000
+https://cloud.odysee.live/content/9f638b94d11d879726ae55dd5a0923621b96a45b/master.m3u8
+#EXTINF:0,RT France (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8
+#EXTINF:0,RT India (1080p)
+#EXTVLCOPT:network-caching=1000
+https://rt-india.rttv.com/dvr/rtindia/playlist.m3u8
+#EXTINF:0,RT News (1080p) [Not 24/7]
+#EXTVLCOPT:http-referrer=https://odysee.com/
+#EXTVLCOPT:network-caching=1000
+https://cloud.odysee.live/content/fdd11cb3ab75f95efb7b3bc2d726aa13ac915b66/master.m3u8
+#EXTINF:0,RTHK TV 35 (#EXTVLCOPT:network-caching=1000
+https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
+#EXTINF:0,RTM ASEAN
+#EXTVLCOPT:network-caching=1000
+https://d25tgymtnqzu8s.cloudfront.net/event/smil:event1/chunklist_b2596000_slENG.m3u8
+#EXTINF:0,RTP Noticias (720p) [Not 24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+#EXTVLCOPT:network-caching=1000
+https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
+#EXTINF:0,RTP Noticias (504p) [Not 24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+#EXTVLCOPT:network-caching=1000
+https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8
+#EXTINF:0,RTSH 24 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://178.33.11.6:8696/live/rtsh24/playlist.m3u8
+#EXTINF:0,RTU (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid=
+#EXTINF:0,Rudaw TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.rudaw.net/hls/rudaw-tv/master.m3u8
+#EXTINF:0,SABC Lehae [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8
+#EXTINF:0,SABC News (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
+#EXTINF:0,Sach Bedhadak (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/SACHBEDHADAK/index.m3u8
+#EXTINF:0,Sadhna Plus News (720p)
+#EXTVLCOPT:network-caching=1000
+https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8
+#EXTINF:0,Sahana News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt03.tangotv.in/SAHANANEWS/index.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Sakshi Tv (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/sakshi-tv/index.m3u8?ads.vf=V-hlmSQNYO4
+#EXTINF:0,Salaam TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8
+#EXTINF:0,Samachar Plus
+#EXTVLCOPT:network-caching=1000
+https://cdn-2.pishow.tv/live/269/master.m3u8
+#EXTINF:0,Samachar Plus 24x7 (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt05.tangotv.in/VERTENTSAMACHARPLUS/index.m3u8
+#EXTINF:0,Samay Kolkata (1080p)
+#EXTVLCOPT:network-caching=1000
+https://server.livelegitpro.in/samaykolkata/samaykolkata/index.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Sandesh News (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/sandesh-news/index.m3u8?ads.vf=-cicf8IVlO8
+#EXTINF:0,Saraounia TV
+#EXTVLCOPT:network-caching=1000
+https://live20.bozztv.com/dvrfl06/astv/astv-saraouna/index.m3u8
+#EXTINF:0,Sathiyam TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://live-cf-sathiyamtv.dailyhunt.in/master.m3u8
+#EXTINF:0,SC Currents
+#EXTVLCOPT:network-caching=1000
+https://reflect-communitytv.cablecast.tv/live-5/live/stream-3/live.m3u8
+#EXTINF:0,Scripps News
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5459795fc9f133a519bc0bef.m3u8
+#EXTINF:0,Scripps News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/7e1c26b7-7975-4240-9a4f-480eaa8f3ea4/playlist.m3u8
+#EXTINF:0,SET News (#EXTVLCOPT:network-caching=1000
+http://seb.sason.top/sc/sllive_fhd.m3u8
+#EXTINF:0,Shams TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://stream.shams.tv/hls/stream.m3u8
+#EXTINF:0,SIC Notícias (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://sicnot.live.impresa.pt/sicnot.m3u8
+#EXTINF:0,Silverbird News 24 (576p)
+#EXTVLCOPT:network-caching=1000
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8
+#EXTINF:0,Sin Po TV (540p)
+#EXTVLCOPT:network-caching=1000
+https://cdn10jtedge.indihometv.com/atm/DASH/sinpotv/manifest.mpd
+#EXTINF:0,Sindh TV News (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a00v/index.m3u8
+#EXTINF:0,Sindo News TV
+#EXTVLCOPT:network-caching=1000
+https://cdn10jtedge.indihometv.com/atm/DASH/mncnews/manifest.mpd
+#EXTINF:0,SK 1 (720p)
+#EXTVLCOPT:network-caching=1000
+http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
+#EXTINF:0,Sky News Arabia (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
+#EXTINF:0,Sky News Arabia (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://stream.skynewsarabia.com/ott/ott.m3u8
+#EXTINF:0,Sky News Arabia (Portrait) (1280p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://stream.skynewsarabia.com/vertical/vertical.m3u8
+#EXTINF:0,Sky News Arabia Vertical (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8
+#EXTINF:0,Sky News Extra 1 (540p)
+#EXTVLCOPT:network-caching=1000
+https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
+#EXTINF:0,Sky News Extra 2 (540p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
+#EXTINF:0,Sky News Extra 3 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
+#EXTINF:0,SNN TV [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live2.snn.ir/hls/snn2_hd720/index.m3u8
+#EXTINF:0,Somoy News TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://bozztv.com/rongo/rongo-somoy/index.m3u8
+#EXTINF:0,Star Bharat (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.253.18.58:8000/play/a00u
+#EXTINF:0,Star Bharat HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.122.249.134:8000/play/a054
+#EXTINF:0,Star Kentrikis Elladas (1080p)
+#EXTVLCOPT:network-caching=1000
+https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
+#EXTINF:0,Start TV (480p)
+#EXTVLCOPT:network-caching=1000
+https://live.cast-control.eu/StartMedia/StartMedia/playlist.m3u8
+#EXTINF:0,Stêrk TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://muzkurd.com/sterktv/sterk/playlist.m3u8
+#EXTINF:0,STV Haryana News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt01.tangotv.in/STVHARYANANEWS/index.m3u8
+#EXTINF:0,STV News and General
+#EXTVLCOPT:network-caching=1000
+http://61.173.144.157:9901/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:0,STZ TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
+#EXTINF:0,Suceso TV [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live.enhdtv.com:8081/8060/index.m3u8
+#EXTINF:0,Such TV
+#EXTVLCOPT:network-caching=1000
+https://video.primexsports.com/suchnews/live/playlist.m3u8
+#EXTINF:0,Sudarshan News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8
+#EXTINF:0,Suno News HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a02a/index.m3u8
+#EXTINF:0,Sunu Label TV (480p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live3.acangroup.org:1929/publiclive/sunulabel/playlist.m3u8
+#EXTINF:0,Super Express TV (1080i)
+#EXTVLCOPT:network-caching=1000
+https://s-pl-01.mediatool.tv/playout/sepl-abr/index.m3u8
+#EXTINF:0,Swadesh News (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-2.pishow.tv/live/465/master.m3u8
+#EXTINF:0,Swaraj Express SMBC (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cdn-2.pishow.tv/live/477/master.m3u8
+#EXTINF:0,Swatantra TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8
+#EXTINF:0,Syri (720p)
+#EXTVLCOPT:network-caching=1000
+https://stream.syritv.al/live/syritv/playlist.m3u8
+#EXTINF:0,Syria TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:0,T13 (720p)
+#EXTVLCOPT:network-caching=1000
+https://jireh-2-hls-video-us-isp.dps.live/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8
+#EXTINF:0,T News (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-1.pishow.tv/live/385/master.m3u8
+#EXTINF:0,Tamil Janam (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt01.tangotv.in/JANAMTVTAMIL/index.m3u8
+#EXTINF:0,TBS News (544p)
+#EXTVLCOPT:network-caching=1000
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs11
+#EXTINF:0,TCM 10 HD (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.tcm10.com.br/tcm10hd/stream.m3u8
+#EXTINF:0,TDM Info. Macau (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
+#EXTINF:0,Tele Sondrio News (480p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://59d8c0cee6f3d.streamlock.net/tsn/tsn_mobile/playlist.m3u8
+#EXTINF:0,Telecanal (720p)
+#EXTVLCOPT:network-caching=1000
+http://45.232.210.1:8029/play/a00s/index.m3u8
+#EXTINF:0,Telegela 647
+#EXTVLCOPT:network-caching=1000
+https://64b16f23efbee.streamlock.net/telegela/telegela/playlist.m3u8
+#EXTINF:0,Telejato (720p)
+#EXTVLCOPT:network-caching=1000
+https://telejato.liberotratto.com/hls/0/stream.m3u8
+#EXTINF:0,TeleMoldova + [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://vdo.ssl-stream.com:3247/stream/play.m3u8
+#EXTINF:0,Telenews TV
+#EXTVLCOPT:network-caching=1000
+https://hilandofinotv.essastream.com:3480/live/telenewscanallive.m3u8
+#EXTINF:0,Telesur (480p)
+#EXTVLCOPT:network-caching=1000
+https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8
+#EXTINF:0,Telesur English (480p)
+#EXTVLCOPT:network-caching=1000
+https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
+#EXTINF:0,Telesur English HD (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
+#EXTINF:0,Telesur HD (1080p)
+#EXTVLCOPT:network-caching=1000
+https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+#EXTINF:0,Television del Este (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8
+#EXTINF:0,Tempo Afric TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://streamspace.live/hls/tempoafrictv/livestream.m3u8
+#EXTINF:0,TGCom 24 [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://live2-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(kf)/index.m3u8
+#EXTINF:0,TGRT Haber (720p)
+#EXTVLCOPT:network-caching=1000
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:0,Thanthi TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/1612/master.m3u8
+#EXTINF:0,The First TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://thefirst-oando.amagi.tv/playlist.m3u8
+#EXTINF:0,The News Forum (1080p)
+#EXTVLCOPT:network-caching=1000
+http://name-port.to/live/Gregory123/Gregory321/2420047.ts
+#EXTINF:0,The Reuters 60 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00453-amg00453c1-distrotv-us-7691.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-distrotvus/playlist.m3u8
+#EXTINF:0,The Young Turks (TYT) (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tyt-xumo-us.amagi.tv/hls/amagi_hls_data_tytnetwor-tyt-xumo/CDN/master.m3u8
+#EXTINF:0,Time Vision News (720p)
+#EXTVLCOPT:network-caching=1000
+http://rtmp.logichost.in:1935/timevision/timevision/playlist.m3u8
+#EXTINF:0,Times Brasil (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cr7v.short.gy/ManoTV/TimesBrasil/Whats75991634025/CNBC/Index.m3u8
+#EXTINF:0,Times Now Navbharat (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://amg01448-samsungin-tinnavbharat-samsungin-ad-m8.amagi.tv/playlist/amg01448-samsungin-tinnavbharat-samsungin/playlist.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - Times Now News (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/times-now-news/master.m3u8?ads.vf=yxbqJWPCXd4
+#EXTINF:0,Times Now World (1080p)
+#EXTVLCOPT:network-caching=1000
+http://103.72.101.252:8080/live/876.m3u8
+#EXTINF:0,TN (2160p)
+#EXTVLCOPT:network-caching=1000
+https://latam-cache-sv2-cdn.latamlive.net/TN_ENC_LIVE/index.mpd
+#EXTINF:0,TNP News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8
+#EXTINF:0,TODAY All Day (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d37kx062o4ii0p.cloudfront.net/master.m3u8
+#EXTINF:0,TOI Global (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.sli.ke/live/npnhm84gz9/master.m3u8
+#EXTINF:0,Tolo News (720p)
+#EXTVLCOPT:network-caching=1000
+https://raw.githubusercontent.com/taodicakhia/IPTV_Exception/master/channels/af/tolonews.m3u8
+#EXTINF:0,Tonghua TV (1080p)
+#EXTVLCOPT:network-caching=1000
+http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+#EXTINF:0,Top News (720p)
+#EXTVLCOPT:network-caching=1000
+https://live.topnews.co.th/hls/topnews_a_720.m3u8
+#EXTINF:0,Top Stories by Newsy (720p)
+#EXTVLCOPT:network-caching=1000
+https://content.uplynk.com/channel/33c48f602cfd4474b957eb4ad999caf8.m3u8
+#EXTINF:0,TRA 2 (576p)
+#EXTVLCOPT:network-caching=1000
+https://live20.bozztv.com/akamaissh101/ssh101/rctvhdtra/playlist.m3u8
+#EXTINF:0,Trailers (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8
+#EXTINF:0,TribunaTV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cloudflare.streamgato.us:3300/live/tribunatvlive.m3u8
+#EXTINF:0,TRT (720p)
+#EXTVLCOPT:network-caching=1000
+https://av.hellasnet.tv/rst/trt/main_stream.m3u8
+#EXTINF:0,TRT Arabi (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:0,TRT Haber (720p)
+#EXTVLCOPT:network-caching=1000
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:0,TRT World (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:0,TRT World HD
+#EXTVLCOPT:network-caching=1000
+https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
+#EXTINF:0,TSi (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
+#EXTINF:0,TürkHaber (720p)
+#EXTVLCOPT:network-caching=1000
+https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
+#EXTINF:0,TV5 Kannada (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/1526/master.m3u8
+#EXTINF:0,TV5Monde Info (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
+#EXTINF:0,TV5 News (576p)
+#EXTVLCOPT:network-caching=1000
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/tv5_nim_https/110322/tv5/playlist.m3u8
+#EXTINF:0,TV9 Bangla (720p)
+#EXTVLCOPT:network-caching=1000
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
+#EXTINF:0,TV9 Bharatvarsh (720p)
+#EXTVLCOPT:network-caching=1000
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/playlist.m3u8
+#EXTINF:0,TV9 Gujarati (720p)
+#EXTVLCOPT:network-caching=1000
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9guj3ki8lu/liveabr/playlist.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - TV9 Kannada (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/tv9-kannada/main.m3u8?ads.vf=FNdRKVQYaHW
+#EXTINF:0,TV9 Marathi (720p)
+#EXTVLCOPT:network-caching=1000
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9marlygv8h/liveabr/playlist.m3u8
+#EXTINF:0,tv9 Telemaremma (576p)
+#EXTVLCOPT:network-caching=1000
+https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8
+#EXTINF:0,TV9 Telugu (720p)
+#EXTVLCOPT:network-caching=1000
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/playlist.m3u8
+#EXTINF:0,TV13 Gujarati (720p)
+#EXTVLCOPT:network-caching=1000
+https://live.wrencdn.in/wrencdn/hls/tv13_web/index.m3u8
+#EXTINF:0,TV A Folha (720p)
+#EXTVLCOPT:network-caching=1000
+https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
+#EXTINF:0,TV Arta (720p)
+#EXTVLCOPT:network-caching=1000
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
+#EXTINF:0,TV Brusque (720p)
+#EXTVLCOPT:network-caching=1000
+https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
+#EXTINF:0,TV do Povo (540p)
+#EXTVLCOPT:network-caching=1000
+https://video01.logicahost.com.br/tvdopovo1/tvdopovo1/playlist.m3u8
+#EXTINF:0,Tv Famypanc HD (1080p)
+#EXTVLCOPT:network-caching=1000
+https://panel.host-live.com:19360/8042/8042.m3u8
+#EXTINF:0,TV Jadran (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
+#EXTINF:0,TV La Capitale
+#EXTVLCOPT:network-caching=1000
+https://stream.berosat.live:19360/tv-capitale-tream/tv-capitale-tream.m3u8
+#EXTINF:0,TV Modelo (720p)
+#EXTVLCOPT:network-caching=1000
+https://video09.logicahost.com.br/tvmodelo/tvmodelo/playlist.m3u
+#EXTINF:0,TV Natal (1080p)
+#EXTVLCOPT:network-caching=1000
+http://185.228.163.146:8000/play/a01y/index.m3u8
+#EXTINF:0,TV Paraense (720p)
+#EXTVLCOPT:network-caching=1000
+https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u
+#EXTINF:0,TV Peru Noticias (360p)
+#EXTVLCOPT:http-referrer=http://www.tvperu.gob.pe/noticias
+#EXTVLCOPT:network-caching=1000
+https://cdnhd.iblups.com/hls/902c1a0395264f269f1160efa00660e47.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="News" - TV Punjab (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/tv-punjab/master.m3u8?ads.vf=W-glh07KfBm
+#EXTINF:0,TV Sim Cachoeiro (720p)
+#EXTVLCOPT:network-caching=1000
+https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8
+#EXTINF:0,TV Sim Colatina (720p)
+#EXTVLCOPT:network-caching=1000
+https://5cf4a2c2512a2.streamlock.net/8132/8132/playlist.m3u8
+#EXTINF:0,TV Sim São Mateus (720p)
+#EXTVLCOPT:network-caching=1000
+https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8
+#EXTINF:0,TV SUD (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://stream2.live-stream.ro/WebRTCApp/streams/118334672595255049029831.m3u8
+#EXTINF:0,TV Zoom (720p)
+#EXTVLCOPT:network-caching=1000
+https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
+#EXTINF:0,TV-Nord (1080p)
+#EXTVLCOPT:network-caching=1000
+https://6065d3147e895.streamlock.net:4444/npcl/live/playlist.m3u8
+#EXTINF:0,TVBS News (TVBS#EXTVLCOPT:network-caching=1000
+http://seb.sason.top/sc/tvbsxw_fhd.m3u8
+#EXTINF:0,TVC News (576p)
+#EXTVLCOPT:network-caching=1000
+http://69.64.57.208/tvcnews/playlist.m3u8
+#EXTINF:0,TVídeoNews (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
+#EXTINF:0,TVK Stella (576p)
+#EXTVLCOPT:network-caching=1000
+https://stream.tvkstella.pl/stella/stella.m3u8
+#EXTINF:0,TVM El Salvador [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+http://201.247.102.189/tmp_hls/stream/index.m3u8
+#EXTINF:0,TVM News+ [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+http://80.79.6.221:25461/smash/public/20
+#EXTINF:0,TVN24 (720p)
+#EXTVLCOPT:network-caching=1000
+https://ss2.tvrdomi.com:1936/vozzmedianetwork/vozzmedianetwork/playlist.m3u8
+#EXTINF:0,TVP World (1080p)
+#EXTVLCOPT:network-caching=1000
+https://lowa8026-cmyk.github.io/tvpvod/399731.m3u8
+#EXTINF:0,TVR Info
+#EXTVLCOPT:network-caching=1000
+https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/chunklist_b5160000.m3u8
+#EXTINF:0,UMSA TVU LP (720p)
+#EXTVLCOPT:http-referrer=https://tvu.umsa.bo/en-vivo
+#EXTVLCOPT:network-caching=1000
+https://live.enhdtv.com:8081/8190/tracks-v1a1/mono.m3u8
+#EXTINF:0,UN24 (720p)
+#EXTVLCOPT:http-referrer=https://un24.tv/
+#EXTVLCOPT:network-caching=1000
+https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8
+#EXTINF:0,UN Web TV (540p)
+#EXTVLCOPT:network-caching=1000
+https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
+#EXTINF:0,UNews
+#EXTVLCOPT:network-caching=1000
+https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8
+#EXTINF:0,Unicanal (1080p)
+#EXTVLCOPT:http-referrer=https://unicanal.com.py/
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8
+#EXTINF:0,Unifranz (720p)
+#EXTVLCOPT:network-caching=1000
+https://live.enhdtv.com:8081/8192/index.m3u8
+#EXTINF:0,USA Today (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8
+#EXTINF:0,UzReport TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
+#EXTINF:0,V6 News (576p)
+#EXTVLCOPT:network-caching=1000
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/v6news_nim_https/140622/v6news/playlist.m3u8
+#EXTINF:0,Velicham TV (576p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-3.pishow.tv/live/461/master.m3u8
+#EXTINF:0,Vergina TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://verginanews.gr:8443/hls_live/stream1.m3u8
+#EXTINF:0,V#EXTVLCOPT:network-caching=1000
+https://live.fptplay53.net/epzch2/vinhlong1_abr.smil/chunklist.m3u8
+#EXTINF:0,V#EXTVLCOPT:network-caching=1000
+https://live.fptplay53.net/epzsd1/vinhlong5_vhls.smil/chunklist.m3u8
+#EXTINF:0,VIP News (360p)
+#EXTVLCOPT:network-caching=1000
+https://live.vipnews24x7.co.in/vipnews24x7/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
+#EXTINF:0,Vísir (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.visir.is/hls-live/visir.smil/playlist.m3u8
+#EXTINF:0,Vistaar News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/VISTAARNEWS/index.m3u8
+#EXTINF:0,VNP
+#EXTVLCOPT:network-caching=1000
+https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
+#EXTINF:0,VOA Persian (1080p)
+#EXTVLCOPT:network-caching=1000
+https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
+#EXTINF:0,VOA TV Africa (1080p)
+#EXTVLCOPT:network-caching=1000
+https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8
+#EXTINF:0,Voice of Lebanon (1080p)
+#EXTVLCOPT:network-caching=1000
+https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8
+#EXTINF:0,Vouli TV (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://dev.aftermind.xyz/edge-hls/unitrust/voulitv/index.m3u8?token=8TXWzhY3h6jrzqEqx
+#EXTINF:0,VPItv (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ott3.streann.com/loadbalancer/services/public/channels/5d23d5882cdce61dae029fd8/playlist.m3u8
+#EXTINF:0,VSH News (576p)
+#EXTVLCOPT:network-caching=1000
+http://103.250.28.74:8000/play/a00w/index.m3u8
+#EXTINF:0,VTV (1080p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://vtvstream.vnews.mv/vtvlive/vmedia/playlist.m3u8
+#EXTINF:0,VTV News (576p)
+#EXTVLCOPT:network-caching=1000
+https://mumt04.tangotv.in/VTV/index.m3u8
+#EXTINF:0,W14DK-D 14.2 NEWSNET
+#EXTVLCOPT:network-caching=1000
+https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8
+#EXTINF:0,WAGA-DT1
+#EXTVLCOPT:network-caching=1000
+https://dvrfl03.bozztv.com/hondu/hondu-rick-fox5/index.m3u8
+#EXTINF:0,WBRZ Weather Channel Baton Rouge LA (480p)
+#EXTVLCOPT:network-caching=1000
+https://d2a6g6zgxepbwi.cloudfront.net/wbrz-edge/weather.stream_360p/playlist.m3u8
+#EXTINF:0,Welat TV (1080i)
+#EXTVLCOPT:network-caching=1000
+https://stream.badinan.xyz/welat/tv/playlist.m3u8
+#EXTINF:0,WELT (1080p) [Geo-Blocked]
+#EXTVLCOPT:network-caching=1000
+https://viamotionhsi.netplus.ch/live/eds/n24/browser-HLS8/n24.m3u8
+#EXTINF:0,WGAL-DT3 (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://lowa8026-cmyk.github.io/iptv/WGAL-DT3/index.m3u8
+#EXTINF:0,WGGS-DT2 (720p)
+#EXTVLCOPT:network-caching=1000
+https://content.uplynk.com/channel/1f93c13275024afb9e0ead299624073d.m3u8
+#EXTINF:0,WION (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:0,WJBK-DT1 (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox2detroitwjbk-vizious/playlist.m3u8
+#EXTINF:0,WSOC Now (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8
+#EXTINF:0,WTMO-CD1
+#EXTVLCOPT:network-caching=1000
+https://dvrfl03.bozztv.com/hondu-telexitos/index.m3u8
+#EXTINF:0,YES
+#EXTVLCOPT:network-caching=1000
+https://customer-ujex1meek7koqd9x.cloudflarestream.com/4f0b316cdb0fbb7f8ca93860ed11d38b/manifest/video.m3u8
+#EXTINF:0,Zee 24 Ghanta (576p)
+#EXTVLCOPT:network-caching=1000
+http://45.148.145.57/IN_Zee24Ghanta/index.m3u8
+#EXTINF:0,Zee 24 Kalak (720p)
+#EXTVLCOPT:network-caching=1000
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8
+#EXTINF:0,Zee 24 Taas (720p)
+#EXTVLCOPT:network-caching=1000
+https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8
+#EXTINF:0,Zee Bharat (720p)
+#EXTVLCOPT:network-caching=1000
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8
+#EXTINF:0,Zee Bihar Jharkhand (720p)
+#EXTVLCOPT:network-caching=1000
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeebiharjharkhand/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/28077955-07d7-4ae2-8b11-9f318cd69420/main.m3u8
+#EXTINF:0,Zee Delhi NCR Haryana (720p)
+#EXTVLCOPT:network-caching=1000
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8
+#EXTINF:0,Zee Kannada News (720p)
+#EXTVLCOPT:network-caching=1000
+https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8
+#EXTINF:0,Zee Madhya Pradesh Chhattisgarh (720p)
+#EXTVLCOPT:network-caching=1000
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8
+#EXTINF:0,Zee Malayalam News (720p)
+#EXTVLCOPT:network-caching=1000
+https://d1ty2af03alkwd.cloudfront.net/index_4.m3u8
+#EXTINF:0,Zee News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
+#EXTINF:0,Zee Punjab Haryana Himachal (720p)
+#EXTVLCOPT:network-caching=1000
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8
+#EXTINF:0,Zee Rajasthan (720p)
+#EXTVLCOPT:network-caching=1000
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8
+#EXTINF:0,Zee Tamil News (720p)
+#EXTVLCOPT:network-caching=1000
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/ZMCL/ZeeTamilNews.m3u8
+#EXTINF:0,Zee Telugu News (720p)
+#EXTVLCOPT:network-caching=1000
+https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjcxOTc5NzJ9.O4qmdMPbHwKrCg6hFXvD70vjSPWKQd0a7NrjmFdeMB8
+#EXTINF:0,Zee Uttar Pradesh/Uttarakhand (720p)
+#EXTVLCOPT:network-caching=1000
+https://duw35ict5q7th.cloudfront.net/index_3.m3u8
+#EXTINF:0,ZillarBarta News
+#EXTVLCOPT:network-caching=1000
+https://server.zillarbarta.com/zillarbarta/index.m3u8
+#EXTINF:0,Zoom TV Kurdish (720p)
+#EXTVLCOPT:http-referrer=https://zoomnews.info/
+#EXTVLCOPT:network-caching=1000
+https://live.zoomnews.info/live/Zoom_playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://player.smotrim.ru/iframe/stream/live_id/0487fd79-60e6-4333-a545-909d6e015173
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://donmedia.bonus-tv.ru/cdn/donmedia/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://176.110.1.30:1935/live/donbasonline/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://sevas.1tvcrimea.ru/legendarniy24.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://live1.1tvcrimea.ru/milletlive.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://streaming.televizor-24-tochka.ru/live/27.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://video.govoritmoskva.ru/rufm/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://vgtrkregion-reg.cdnvideo.ru/vgtrk/habarovsk/russia24-sd/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://ott.columbus.te.ua/ternopil1/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://st2.mediabay.tv/KG_KTRK-Ala-too/playlist.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://live.cztv.cc:85/live/xwpd.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv1stream.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://117.156.28.119/270000001111/1110000001/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://cityeden.catcast.tv/content/38398/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://cityeden.catcast.tv/content/41327/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://cityeden.catcast.tv/content/45269/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://cityeden.catcast.tv/content/34185/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://cityeden.catcast.tv/content/41331/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://cityeden.catcast.tv/content/40783/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://v2.catcast.tv/content/38128/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://cityeden.catcast.tv/content/45268/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://cityeden.catcast.tv/content/41333/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://player.smotrim.ru/iframe/stream/live_id/78a66c7c-df38-4091-b2e1-9eeeb4c96338
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://31.148.48.15/Feniks_plus_kino/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8
